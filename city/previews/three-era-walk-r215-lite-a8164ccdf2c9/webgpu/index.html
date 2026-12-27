@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>长沙时行 · 四景漫游</title><link rel="stylesheet" href="./world.css"><link rel="stylesheet" href="./era-guide.css"><link rel="stylesheet" href="./era-atmosphere.css"><link rel="stylesheet" href="./demo-route.css">
+<link rel="stylesheet" href="./hbs-visitor-layout.css">
+<link rel="stylesheet" href="./guest.css"></head>
+<body data-building-timeline="enabled">
+  <canvas id="world" aria-label="长沙三个年代的 WebGPU 三维城市"></canvas>
+  <div id="era-atmosphere" aria-hidden="true" hidden></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <header class="masthead"><a class="identity" href="./index.html?tour=three-eras-r1&amp;era=1975&amp;focus=bridge-deck-walk"><span class="seal">長沙</span><span>长沙 · 历史时空<small>山水之间，走入时间</small></span></a><div class="top-actions"><span id="backend" class="status">正在初始化</span><button id="open-inventory" aria-expanded="false" aria-controls="inventory">地点与建筑</button><a href="../../../../">制作台 ↗</a></div></header>
+  <main class="world-interface">
+    <section class="scene-caption"><p class="eyebrow" id="scene-kicker">XIANGJIANG · CHANGSHA</p><h1 id="scene-title">沿江而行</h1><p id="scene-description">湘江、洲与两岸街区，在同一片山水中观察三个年代。</p><span class="scope-label" id="scope">正在加载地形与年代资料</span><br><output id="reflection-size" class="scope-label" hidden></output>
+      <a id="daximen-sources" class="scope-label" href="../daximen-cross-period.html" hidden>查看大西门两条街的原件 ↗</a>
+      <button id="play-water-scales" class="play-water-scales" hidden>播放水面远近变化</button>
+      <label id="tour-stops-line" class="tour-stops" hidden><select id="tour-stops" aria-label="当前年代的地点" disabled></select></label>
+      <a id="demo-launcher" class="demo-launcher" href="../../../../">观览三期十处 ↗</a>
+      <section id="demo-route" class="demo-route" aria-label="三期十处观览" hidden>
+        <select id="demo-select" aria-label="在三期中选一个观览地点"><option value="">选择观览地点</option></select>
+        <p id="demo-description" aria-live="polite"></p>
+        <div class="demo-actions"><button id="demo-previous" type="button">上一站</button><button id="demo-next" type="button">开始观览</button><a id="demo-reference" href="../../../../" hidden>查看依据 ↗</a></div>
+        <div class="demo-compare" aria-label="同一机位切换年代" role="group">
+          <span>同机位</span>
+          <button type="button" data-demo-era="1871" aria-pressed="false" disabled>1871</button>
+          <button type="button" data-demo-era="1975" aria-pressed="false" disabled>1975</button>
+          <button type="button" data-demo-era="2026" aria-pressed="false" disabled>2026</button>
+        </div>
+        <details id="demo-detail-panel" hidden>
+          <summary>细看本期场景</summary>
+          <select id="demo-detail" aria-label="细看本期场景"></select>
+        </details>
+      </section>
+      <div id="journey-controls" class="journey-controls" aria-label="漫游控制" hidden>
+        <button id="journey-play" type="button">播放漫游</button>
+        <span id="journey-phase">江心与两岸</span>
+        <input id="journey-seek" aria-label="漫游进度" type="range" min="0" max="36" value="0" step="0.1">
+      </div>
+    </section>
+    <nav class="vistas" aria-label="观察视角"><button data-focus="river" class="selected">湘江两岸</button><button data-focus="river-contact">湘江近岸</button><button data-focus="river-contact-middle" data-reflection-view hidden>升到 25 米</button><button data-focus="river-contact-high" data-reflection-view hidden>升到 49 米</button><button data-focus="river-city-journey" data-journey-focus hidden>江岸到五一路</button><button data-focus="bridge-town-journey" data-bridge-town-focus hidden>溁湾镇到五一路</button><button data-focus="bridge-crossing" data-bridge-1975 hidden>湘江一桥</button><button data-focus="bridge-deck-walk" data-bridge-1975 hidden>桥上步行</button><button data-focus="bank-waterline-east" data-bank-focus hidden>东岸水线</button><button data-focus="bank-east" data-bank-focus hidden>东岸材质</button><button data-focus="bank-west" data-bank-focus hidden>西岸材质</button><button data-focus="river-sun" data-daylight-focus hidden>湘江逆光</button><button data-focus="river-glints" data-daylight-focus hidden>近水碎光</button><button data-focus="eastern-seam" data-exterior-focus hidden>河东接续</button><button data-focus="southern-seam" data-exterior-focus hidden>城南接续</button><button data-focus="northern-seam" data-exterior-focus data-north-exterior hidden>观沙岭北段</button><button data-focus="station-clock-view" data-modern-station hidden>长沙站西站房</button><button data-focus="station-plaza-view" data-modern-station hidden>长沙站广场</button><button data-focus="kaifu-approach" data-kaifu-context hidden>开福寺进场</button><button data-focus="xiaowumen-yard" data-old-station-fit hidden>老站站前与铁路</button><button data-focus="changsha-old-station" data-old-station hidden>小吴门老站</button><button data-focus="meixi-arts-campus" data-meixi-arts-focus hidden>梅溪湖艺术中心</button><button data-focus="meixi-arts-lakeside" data-meixi-arts-focus hidden>沿湖看场馆</button><button data-focus="meixi-arts-plaza" data-meixi-arts-focus hidden>三馆广场</button><button data-focus="meixi-arts-grand-foyer" data-meixi-arts-focus hidden>大剧院入口</button><button data-focus="meixi-west" data-meixi-focus hidden>岳麓 · 梅溪湖</button><button data-focus="qing-west-chaozong" data-qing-west hidden>潮宗街 · 西墙核对</button><button data-focus="qing-west-pozi" data-qing-west hidden>坡子街南 · 西墙核对</button><button data-focus="qing-east-overview" data-qing-east-focus hidden>1871 · 东南城墙</button><button data-focus="qing-east-liuyang" data-qing-east-focus hidden>浏阳门以南</button><button data-focus="qing-east-tianxin" data-qing-east-focus hidden>天心阁存墙</button><button data-focus="h08-west-overview" data-h08-west-focus hidden>1975 · 河西三处</button><button data-focus="h08-west-yinpenling" data-h08-west-focus hidden>银盆岭</button><button data-focus="h08-west-yingwan" data-h08-west-focus hidden>溁湾镇与望月湖</button><button data-focus="h08-west-campus" data-h08-west-focus hidden>中南矿冶学院</button><button data-focus="yingwan-1975" data-yingwan-focus hidden>1975 · 溁湾镇</button><button data-focus="heiwado-site" data-heiwado-focus hidden>平和堂 · 天际线</button><button data-focus="heiwado-street" data-heiwado-focus hidden>平和堂 · 近街</button><button data-focus="hunan-broadcasting" data-hbs-focus hidden>金鹰大厦</button><button data-focus="hunan-broadcasting-entry" data-hbs-focus hidden>广电入口</button><button data-focus="hunan-broadcasting-bridge" data-hbs-focus hidden>金鹰大厦连桥</button><button data-focus="martyrs-tower" data-park-focus hidden>1975 · 烈士塔</button><button data-focus="growth-1975" data-growth-1975 hidden>1975 · 两岸建筑覆盖</button><button data-focus="wuyi-1975-frontages" data-fronts-1975 hidden>1975 · 河东街坊</button><button data-focus="outer-north-1975" data-outer-1975 hidden>1975 · 城北湘江</button><button data-focus="outer-south-1975" data-outer-1975 hidden>1975 · 城南街坊</button><button data-focus="overview">全城鸟瞰</button><button data-focus="modern-extent-overview" data-modern-extent-focus hidden>现代区域建成迹象</button><button data-focus="regional-land" data-regional-focus hidden>全城与远山</button><button data-focus="tianxin-compound" data-tianxin-focus hidden>天心阁</button><button data-focus="tianxin-annex" data-tianxin-focus hidden>天心阁反向</button><button data-focus="tianxin-walk" data-tianxin-focus hidden>天心阁步行</button><button data-focus="tianxin-slope-approach" data-tianxin-focus hidden>沿坡走向天心阁</button><button data-focus="old-city">旧城核心</button><button data-focus="qing-frontage-walk" data-qing-frontages hidden>1871 · 临街屋组</button><button data-focus="yuelu-academy">岳麓书院</button><button data-focus="academy-front" data-academy-front hidden>书院正立面</button><button data-focus="academy-axis" data-academy-axis hidden>书院落位核对</button><button data-focus="aiwan-pavilion">爱晚亭</button><button data-focus="aiwan-contact">亭台与山地</button></nav>
+    <div id="load-card" class="load-card" role="status"><span class="loading-dot"></span><h2>正在展开长沙</h2><p id="load-message">初始化 WebGPU，并加载现有城市数据…</p><a id="legacy-link" href="../../../../" hidden>打开原有 WebGL 城市 ↗</a></div>
+    <aside id="inventory" class="inventory" aria-labelledby="guide-heading" hidden><div class="drawer-heading"><div><p class="eyebrow" id="guide-era">—</p><h2 id="guide-heading">地点与建筑</h2></div><button id="close-inventory" aria-label="关闭地点与制作进度">×</button></div><div class="progress-row"><strong id="era-count">—</strong><span>地点入口</span><strong>0</strong><span>已验收 demo 区域</span></div>
+      <div id="guide-tabs" role="group" aria-label="浏览内容">
+        <button id="guide-scenes" aria-pressed="true" aria-controls="guide-scene-panel">地点图册</button>
+        <button id="guide-buildings" aria-pressed="false" aria-controls="guide-building-panel">主要建筑</button>
+      </div>
+      <p id="guide-data-status" class="guide-notice" role="status"></p>
+      <section id="guide-scene-panel" aria-label="地点图册">
+        <div id="guide-preview" class="guide-preview" hidden>
+          <h3 id="guide-place-title"></h3>
+          <div id="guide-media" class="guide-media"></div>
+          <p id="guide-status" class="guide-notice" role="status"></p>
+          <p id="guide-image-source" class="guide-source"></p>
+          <p id="guide-evidence" class="drawer-note"></p>
+          <button id="guide-enter">前往此地点 ↗</button>
+        </div>
+        <div id="places" class="guide-places" role="group" aria-label="选择地点"></div>
+      </section>
+      <section id="guide-building-panel" aria-label="主要建筑制作清单" hidden>
+        <p class="drawer-note"><strong id="guide-building-count">—</strong> 座单体。点开建筑可看三维机位、尺度依据与制作状态。</p>
+        <ol id="guide-building-list" class="guide-building-list"></ol>
+      </section>
+      <details><summary>运行与验收记录</summary><p id="proof-summary">精细建筑、区域美术和最终水面仍需独立验收。</p><button id="record-water">录制当前视角 10 秒</button><p id="record-status"></p><pre id="recording-meta"></pre><pre id="diagnostics"></pre></details><div class="drawer-links"><a href="../../../../">原有完整 WebGL 城市 ↗</a><a href="/eras.html">年代图片与资料 ↗</a><a href="../../../../">资产、配置与 API 状态 ↗</a><a href="../../../../">WebGPU / WebGL 对照 ↗</a></div></aside>
+  </main>
+  <footer class="timeline"><div class="era-intro"><span id="era-category">现状参照</span><strong id="era-label">2026</strong></div><div class="era-track" role="group" aria-label="切换年代"><button data-era="1871"><b>1871</b><span>城墙与山水</span></button><i></i><button data-era="1975"><b>1975</b><span>两岸与扩展</span></button><i></i><button data-era="2026" class="selected" aria-pressed="true"><b>2026</b><span>现状参照</span></button></div><div class="navigation-note"><span>拖动环顾 · 滚轮升降</span><span>WASD 移动 · Q / E 升降</span><button id="motion">暂停水面</button></div></footer>
+  <p class="attribution"><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL</a> · Copernicus DEM · Poly Haven CC0 · ambientCG CC0 · <a href="https://vinish.dev/free-3d-models/broadleaf-trees">Trees by Vinish.Dev</a> and <a href="https://vinish.dev/free-3d-models/bushes-and-hedges">shrubs by Vinish.Dev</a> and <a href="https://vinish.dev/free-3d-models/jungle">bamboo by Vinish.Dev</a> and <a href="https://vinish.dev/free-3d-models/sidewalk-and-curb-kit">granite curb by Vinish.Dev</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, scaled and tinted) · <a href="https://3dassets.dev/assets/signal-house-relay-security-fence">Signal House rail CC0</a><br><span>现代地形为历史代理；未考证区域保留粗略状态。</span></p>
+  <div class="extents-control"><button id="extents-toggle" aria-pressed="false">年代范围</button><p id="extents-status" role="status" hidden></p>
+    <details id="extent-evidence" hidden>
+      <summary>范围说明</summary>
+      <dl><dt>建筑分布与墙段</dt><dd id="extent-built"></dd><dt>资料覆盖</dt><dd id="extent-coverage"></dd><dt>行政区划</dt><dd id="extent-admin"></dd></dl>
+      <a id="extent-source" target="_blank" rel="noopener noreferrer">查看资料</a>
+      <a id="extent-north-source" target="_blank" rel="noopener noreferrer" hidden></a>
+    </details>
+  </div>
+  <script type="application/json" id="featured-timeline">{"1871":[["river","湘江两岸"],["overview","全城"],["qing-west-wall-journey","潮宗街"],["qing-east-overview","浏阳门"],["gongyuan-inner-court-eye","贡院"],["gongyuan-exam-lane","贡院号巷"],["chengnan-academy-walk","城南书院"],["aiwan-pavilion","爱晚亭"],["aiwan-qing-stone-slope","爱晚亭坡道"],["aiwan-qing-stone-rails","爱晚亭石栏"],["yuelu-lecture-1871-court","讲堂前庭"],["qing-west-chaozong","西墙北"],["qing-west-pozi","西墙南"],["yuelu-lecture-1871-court-approach","讲堂石阶"],["yuelu-lecture-1871-court-walk","讲堂中路"],["yuelu-lecture-1871-rear","后拜厅"]],"1975":[["overview","全城"],["bridge-water-shadow-journey","一桥水光"],["wuyi-sections-1975","五一路"],["martyrs-lakes","烈士公园"],["growth-1975-east-small","东郊史图"],["east-fringe-new-station","新站图示区"],["east-fringe-figure-5b","东郊论文图"],["east-fringe-h08","马王堆旁"],["h08-west-overview","河西史图"],["wangyuehu-paper-symbol","望月湖纸图"],["hnu-science-east-portal","科学馆东门"],["bridge-rail-walk-1975","一桥桥面"],["csu-twin-halls-1975","民主楼与和平楼"],["tianxin-teahouse-1975-front","茶楼檐下"],["outer-chuangye-court-1975","创业楼"]],"2026":[["overview","全城"],["river-contact","湘江近岸"],["hunan-broadcasting-forecourt","广电中心"],["dufu-huayuan-riverfront","江阁与华远"],["dufu-gallery-walk","江阁低廊"],["tianxin-compound","天心阁"],["kaifu-eaves","开福寺"],["heiwado-street","五一广场"],["station-clock-view","长沙站"],["meixi-arts-campus","梅溪湖"],["site-2026-lecture-hall","岳麓书院"]]}</script>
+  <script type="module" src="./start.js"></script>
+</body></html>

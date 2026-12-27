@@ -1,0 +1,9 @@
+#era-atmosphere {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    radial-gradient(ellipse at 16% 17%, #e5dabf 0%, #d1cdb756 38%, transparent 69%),
+    linear-gradient(166deg, #c7d0c7 0%, #b5c5be 48%, #7a9894 100%);
+}

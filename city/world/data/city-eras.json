@@ -1,0 +1,983 @@
+{
+  "schemaVersion": 1,
+  "id": "changsha-three-eras-v1",
+  "semantics": {
+    "source": "地图/文献/现状数据来源逐项列出，历史到场与形制不由现状点位证明。",
+    "historical": "historicalPresence区分文献沿革、地图语境、现状观察与未知；不表示逐栋复原通过。",
+    "visualTarget": "配色、观察顺序和粗到细路线为美术目标；不改变史料精度。",
+    "coordinates": "x east, north north in project EPSG:32649 local metres; camera/navigation anchors, not surveyed feature centroids.",
+    "review": "Independent review pending at generation; fine geometry approval is not conveyed by this catalogue."
+  },
+  "eras": [
+    {
+      "id": "1871",
+      "year": 1871,
+      "title": "1871 · 城墙与山水",
+      "subtitle": "清代省城的空间骨架",
+      "palette": {
+        "sky": "#d9ded7",
+        "fog": "#ddd7ca",
+        "ground": "#7c835f",
+        "water": "#718f91",
+        "accent": "#876c4a"
+      },
+      "summary": "从山、水、洲和旧城闭合关系进入1871。全域环境保留明确资料代理；具体院落和码头外观逐件考证。",
+      "sourceIds": [
+        "map-1871",
+        "local-geography",
+        "copernicus-glo30"
+      ],
+      "landmarks": [
+        {
+          "id": "xiangjiang",
+          "placeId": null,
+          "name": "湘江 · 城市水系",
+          "x": -650,
+          "north": 0,
+          "kind": "water",
+          "priority": 1,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "orange-landscape",
+            "loc-1975"
+          ],
+          "evidenceNote": "水系大关系有依据；1871沿用1975概化岸线作为明确资料代理，不能解释为清代岸线实测。水位、码头与岸线细部未获批准。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "先读清两岸与江心洲的关系，再看城与山的轮廓。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "yuelu-mountain",
+          "placeId": null,
+          "name": "岳麓山 · 西岸山体",
+          "x": -3583.86,
+          "north": -942.3,
+          "kind": "terrain",
+          "priority": 2,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "copernicus-glo30",
+            "yuelu-landscape"
+          ],
+          "evidenceNote": "观察点取现状岳麓山区域包围盒中心；地形为现代DSM代理，历史林木、建筑、裸地与高程差异未核验。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把西岸山体作为全城纵深与远景的主轮廓。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "center of existing OSM Yuelu landuse bounds; contemporary terrain proxy",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "orange-island",
+          "placeId": null,
+          "name": "橘子洲 · 江心洲",
+          "x": -1130,
+          "north": -450,
+          "kind": "landscape",
+          "priority": 3,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "loc-1975",
+            "orange-landscape"
+          ],
+          "evidenceNote": "1975原图可见CHIEH-TZU CHOU(ORANGE ISLAND)；导航点为洲中部区域估计，非景点测绘。1960公园与2009雕塑不回填1871；2009雕塑不回填1975。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把江心洲留成山与城之间的开阔层次。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "old-city",
+          "placeId": null,
+          "name": "旧城核心 · 城市整体",
+          "x": 600,
+          "north": 550,
+          "kind": "urban-area",
+          "priority": 4,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "map-1871",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "早期旧城以1871城墙闭合关系作拓扑示意；这一点是区域导航，不是单栋建筑。其他时期沿相同区域比较，不能把清代完整城墙延用到1975或2026。",
+          "uncertaintyMeters": 500,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "从整座城的范围、道路密度与体量开始检查。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "tianxin-area",
+          "placeId": "gate",
+          "name": "天心阁与古城墙区域",
+          "x": 779.47,
+          "north": -860.75,
+          "kind": "historic-area",
+          "priority": 5,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "map-1871",
+            "loc-1975",
+            "tianxin-rebuild",
+            "local-geography"
+          ],
+          "evidenceNote": "1871原图可见天心阁符号及城墙关系；现代OSM位置只作区域导航。阁楼高度、斗拱、门窗、材料及清代精确位置均待证。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "沿城市南端高地看城墙与周边街区的关系。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "yuelu-academy",
+          "placeId": "yuelu-academy",
+          "name": "岳麓书院区域",
+          "x": -3175.7,
+          "north": -1265.35,
+          "kind": "landmark",
+          "priority": 6,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "academy-history",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "校方简介记976创建及1903/1926改制；1975图标Hunan University。机构沿革不证明目标年代每栋建筑存在或外观未改。现状点作区域代理。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "先检查山麓教育区域与道路，再独立制作有依据的院落。",
+          "historicalPresence": "documented-lineage",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "aiwan-pavilion",
+          "placeId": "aiwan-pavilion",
+          "name": "爱晚亭区域",
+          "x": -3498.23,
+          "north": -1274.64,
+          "kind": "landmark",
+          "priority": 7,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "aiwan-history",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "档案局记1792创建与1952修葺；1975图标Ai-wan Pavilion。1871不使用1952之后的题额、栏杆与装饰为当年证据；精模未批准。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "沿山脚走入青枫峡，以亭子区域建立近、中景层次。",
+          "historicalPresence": "documented-lineage",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "kaifu-temple",
+          "placeId": "kaifu-temple",
+          "name": "开福寺区域 · 清代状态待考",
+          "x": 398.03,
+          "north": 3700.76,
+          "kind": "landmark",
+          "priority": 8,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "kaifu-lineage",
+            "local-geography"
+          ],
+          "evidenceNote": "现有点位来自现代OSM；新湖南报道提供早期沿革线索，尚未取得直接1871图像或寺志证明当年殿宇状态，仅作区域候选。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把旧城北侧寺院区域列入后续核查。",
+          "historicalPresence": "unverified",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "old-market",
+          "placeId": "market",
+          "name": "旧城商业区域",
+          "x": -100,
+          "north": -300,
+          "kind": "urban-area",
+          "priority": 9,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "map-1871",
+            "local-geography"
+          ],
+          "evidenceNote": "1871图支持城内街巷层级；现有market只是主题区域入口，不认证某条街、某家店、铺面样式或商品。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "看街巷宽窄与旧城密度，不先填满无依据招牌。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "east-bank-docks",
+          "placeId": "dock",
+          "name": "湘江东岸 · 渡运主题区",
+          "x": -280,
+          "north": -650,
+          "kind": "waterfront",
+          "priority": 10,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "loc-1975"
+          ],
+          "evidenceNote": "此点从现状东岸位置选取；没有直接1871码头确址依据，不能命名为已考证清代码头或套用1975装卸设施。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "从江面到城岸之间留出水陆交接空间。",
+          "historicalPresence": "unverified",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        }
+      ],
+      "route": [
+        "xiangjiang",
+        "yuelu-mountain",
+        "orange-island",
+        "old-city",
+        "tianxin-area",
+        "yuelu-academy",
+        "aiwan-pavilion",
+        "kaifu-temple",
+        "old-market",
+        "east-bank-docks"
+      ],
+      "notes": [
+        "旧城地图不覆盖整个100km²；城外不是已证实空地。",
+        "无火车站、广电中心、现代雕塑、现代桥梁的历史完成宣称。"
+      ]
+    },
+    {
+      "id": "1975",
+      "year": 1975,
+      "title": "1975 · 两岸与扩展",
+      "subtitle": "城市图中的山水、校园与交通",
+      "palette": {
+        "sky": "#cbd9de",
+        "fog": "#d1d7d3",
+        "ground": "#6d8066",
+        "water": "#638b99",
+        "accent": "#a36d48"
+      },
+      "summary": "以1975城市图读取两岸、铁路、教育区和公园。普通体量与道路为明确概化，先比较全城空间，再逐栋落实。",
+      "sourceIds": [
+        "loc-1975",
+        "local-geography",
+        "copernicus-glo30"
+      ],
+      "landmarks": [
+        {
+          "id": "xiangjiang",
+          "placeId": null,
+          "name": "湘江 · 城市水系",
+          "x": -650,
+          "north": 0,
+          "kind": "water",
+          "priority": 1,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "orange-landscape",
+            "loc-1975"
+          ],
+          "evidenceNote": "水系大关系有依据；1871沿用1975概化岸线作为明确资料代理，不能解释为清代岸线实测。水位、码头与岸线细部未获批准。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "先读清两岸与江心洲的关系，再看城与山的轮廓。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "yuelu-mountain",
+          "placeId": null,
+          "name": "岳麓山 · 西岸山体",
+          "x": -3583.86,
+          "north": -942.3,
+          "kind": "terrain",
+          "priority": 2,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "copernicus-glo30",
+            "yuelu-landscape"
+          ],
+          "evidenceNote": "观察点取现状岳麓山区域包围盒中心；地形为现代DSM代理，历史林木、建筑、裸地与高程差异未核验。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把西岸山体作为全城纵深与远景的主轮廓。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "center of existing OSM Yuelu landuse bounds; contemporary terrain proxy",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "orange-island",
+          "placeId": null,
+          "name": "橘子洲 · 江心洲",
+          "x": -1130,
+          "north": -450,
+          "kind": "landscape",
+          "priority": 3,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "loc-1975",
+            "orange-landscape"
+          ],
+          "evidenceNote": "1975原图可见CHIEH-TZU CHOU(ORANGE ISLAND)；导航点为洲中部区域估计，非景点测绘。1960公园与2009雕塑不回填1871；2009雕塑不回填1975。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把江心洲留成山与城之间的开阔层次。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "old-city",
+          "placeId": null,
+          "name": "旧城核心 · 城市整体",
+          "x": 600,
+          "north": 550,
+          "kind": "urban-area",
+          "priority": 4,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "map-1871",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "早期旧城以1871城墙闭合关系作拓扑示意；这一点是区域导航，不是单栋建筑。其他时期沿相同区域比较，不能把清代完整城墙延用到1975或2026。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "从整座城的范围、道路密度与体量开始检查。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "tianxin-area",
+          "placeId": "gate",
+          "name": "天心公园与城墙 · 阁楼未重建",
+          "x": 779.47,
+          "north": -860.75,
+          "kind": "historic-area",
+          "priority": 5,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "map-1871",
+            "loc-1975",
+            "tianxin-rebuild",
+            "local-geography"
+          ],
+          "evidenceNote": "1975原图标Tien-hsin Park；阁楼1938毁、1983起重建。此条只指城墙和公园区域，不允许显示1980年代重建阁楼为1975已建。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "沿城市南端高地看城墙与周边街区的关系。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "yuelu-academy",
+          "placeId": "yuelu-academy",
+          "name": "岳麓书院／湖南大学区域",
+          "x": -3175.7,
+          "north": -1265.35,
+          "kind": "landmark",
+          "priority": 6,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "academy-history",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "校方简介记976创建及1903/1926改制；1975图标Hunan University。机构沿革不证明目标年代每栋建筑存在或外观未改。现状点作区域代理。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "先检查山麓教育区域与道路，再独立制作有依据的院落。",
+          "historicalPresence": "documented-lineage",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "aiwan-pavilion",
+          "placeId": "aiwan-pavilion",
+          "name": "爱晚亭区域",
+          "x": -3498.23,
+          "north": -1274.64,
+          "kind": "landmark",
+          "priority": 7,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "aiwan-history",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "档案局记1792创建与1952修葺；1975图标Ai-wan Pavilion。1871不使用1952之后的题额、栏杆与装饰为当年证据；精模未批准。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "沿山脚走入青枫峡，以亭子区域建立近、中景层次。",
+          "historicalPresence": "documented-lineage",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "martyrs-park",
+          "placeId": "martyrs-tower",
+          "name": "烈士公园区域",
+          "x": 1891.47,
+          "north": 1941.67,
+          "kind": "park",
+          "priority": 8,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "1975图明确标Martyrs Park；现状烈士塔点仅作为公园导航。塔与湖岸的目标年代形制尚未获精模审查。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "由旧城向北侧绿地与湖面展开。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "changsha-old-station",
+          "placeId": "station",
+          "name": "长沙老站区 · 小吴门近似位置",
+          "x": 1240.62,
+          "north": 217.13,
+          "kind": "transport",
+          "priority": 9,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "loc-1975",
+            "station-1977"
+          ],
+          "evidenceNote": "采用现有station.epochAnchors[1975]老站近似坐标，不能跳到1977启用的新站。1975图所标New Station不证明新站已经开放。老站房精确外观未核验。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "检查当年的老站区与城区铁路关系。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "xiangjiang-bridge",
+          "placeId": null,
+          "name": "湘江大桥 · 1975地图骨架",
+          "x": -1165.87,
+          "north": 563.2,
+          "kind": "bridge",
+          "priority": 10,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "1975原图标Hsiang-chiang Bridge；导航点取既有1975概化道路线中点，宽度、桥墩和结构细部未核验。",
+          "uncertaintyMeters": 300,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把桥与两岸主路作为城市尺度的横向联系。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "existing 1975-map-xiangjiang-bridge polyline middle vertex",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        }
+      ],
+      "route": [
+        "xiangjiang",
+        "yuelu-mountain",
+        "orange-island",
+        "old-city",
+        "tianxin-area",
+        "yuelu-academy",
+        "aiwan-pavilion",
+        "martyrs-park",
+        "changsha-old-station",
+        "xiangjiang-bridge"
+      ],
+      "notes": [
+        "天心阁现代重建形制不进入1975；先表示城墙/公园区域。",
+        "新站1977落成，1975导航使用老站区域；普通建筑不按现状逐栋回填。"
+      ]
+    },
+    {
+      "id": "2026",
+      "year": 2026,
+      "title": "2026 · 现状参照",
+      "subtitle": "把今天放回同一座城市",
+      "palette": {
+        "sky": "#c7dce7",
+        "fog": "#c9d6dd",
+        "ground": "#718563",
+        "water": "#5a8b9f",
+        "accent": "#567965"
+      },
+      "summary": "由开放地理数据建立现状山水和道路底座。重点地点逐渐用有证据的候选替换粗体量；尚未入城的单体保持独立。",
+      "sourceIds": [
+        "osm-hunan-20261114",
+        "copernicus-glo30"
+      ],
+      "landmarks": [
+        {
+          "id": "xiangjiang",
+          "placeId": null,
+          "name": "湘江 · 城市水系",
+          "x": -650,
+          "north": 0,
+          "kind": "water",
+          "priority": 1,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "orange-landscape",
+            "osm-hunan-20261114"
+          ],
+          "evidenceNote": "水系大关系有依据；1871沿用1975概化岸线作为明确资料代理，不能解释为清代岸线实测。水位、码头与岸线细部未获批准。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "先读清两岸与江心洲的关系，再看城与山的轮廓。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "yuelu-mountain",
+          "placeId": null,
+          "name": "岳麓山 · 西岸山体",
+          "x": -3583.86,
+          "north": -942.3,
+          "kind": "terrain",
+          "priority": 2,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "copernicus-glo30",
+            "yuelu-landscape"
+          ],
+          "evidenceNote": "观察点取现状岳麓山区域包围盒中心；地形为现代DSM代理，历史林木、建筑、裸地与高程差异未核验。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把西岸山体作为全城纵深与远景的主轮廓。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "center of existing OSM Yuelu landuse bounds; contemporary terrain proxy",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "orange-island",
+          "placeId": null,
+          "name": "橘子洲 · 江心洲",
+          "x": -1130,
+          "north": -450,
+          "kind": "landscape",
+          "priority": 3,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "local-geography",
+            "loc-1975",
+            "orange-landscape"
+          ],
+          "evidenceNote": "1975原图可见CHIEH-TZU CHOU(ORANGE ISLAND)；导航点为洲中部区域估计，非景点测绘。1960公园与2009雕塑不回填1871；2009雕塑不回填1975。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "把江心洲留成山与城之间的开阔层次。",
+          "historicalPresence": "geographic-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "old-city",
+          "placeId": null,
+          "name": "旧城核心 · 城市整体",
+          "x": 600,
+          "north": 550,
+          "kind": "urban-area",
+          "priority": 4,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "map-1871",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "早期旧城以1871城墙闭合关系作拓扑示意；这一点是区域导航，不是单栋建筑。其他时期沿相同区域比较，不能把清代完整城墙延用到1975或2026。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "从整座城的范围、道路密度与体量开始检查。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "manual composition point in existing city geometry; not surveyed historic point",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "tianxin-area",
+          "placeId": "gate",
+          "name": "天心阁与古城墙区域",
+          "x": 779.47,
+          "north": -860.75,
+          "kind": "historic-area",
+          "priority": 5,
+          "representation": "existing-proxy",
+          "sourceIds": [
+            "map-1871",
+            "loc-1975",
+            "tianxin-rebuild",
+            "local-geography"
+          ],
+          "evidenceNote": "导航至现状景区代表点；1980年代重建阁楼与城墙分对象看待，现有粗模型不是2026逐构件测绘。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "沿城市南端高地看城墙与周边街区的关系。",
+          "historicalPresence": "documented-context",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "yuelu-academy",
+          "placeId": "yuelu-academy",
+          "name": "岳麓书院区域",
+          "x": -3175.7,
+          "north": -1265.35,
+          "kind": "landmark",
+          "priority": 6,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "academy-history",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "校方简介记976创建及1903/1926改制；1975图标Hunan University。机构沿革不证明目标年代每栋建筑存在或外观未改。现状点作区域代理。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "先检查山麓教育区域与道路，再独立制作有依据的院落。",
+          "historicalPresence": "documented-lineage",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "aiwan-pavilion",
+          "placeId": "aiwan-pavilion",
+          "name": "爱晚亭区域",
+          "x": -3498.23,
+          "north": -1274.64,
+          "kind": "landmark",
+          "priority": 7,
+          "representation": "area-proxy",
+          "sourceIds": [
+            "aiwan-history",
+            "loc-1975",
+            "local-geography"
+          ],
+          "evidenceNote": "档案局记1792创建与1952修葺；1975图标Ai-wan Pavilion。1871不使用1952之后的题额、栏杆与装饰为当年证据；精模未批准。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "沿山脚走入青枫峡，以亭子区域建立近、中景层次。",
+          "historicalPresence": "documented-lineage",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "kaifu-temple",
+          "placeId": "kaifu-temple",
+          "name": "开福寺区域",
+          "x": 398.03,
+          "north": 3700.76,
+          "kind": "landmark",
+          "priority": 8,
+          "representation": "existing-proxy",
+          "sourceIds": [
+            "osm-hunan-20261114",
+            "kaifu-lineage",
+            "local-geography"
+          ],
+          "evidenceNote": "现状OSM寺院轮廓代表点；2026报道提示有景观改造，因此2010年代旧照片不能自动当作2026完整现状。当前只检查区域和粗体量。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "将城北寺院与周边城市体量连接起来。",
+          "historicalPresence": "modern-map-observed",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "changsha-new-station",
+          "placeId": "station",
+          "name": "长沙站 · 现站区域",
+          "x": 4005.88,
+          "north": 304.37,
+          "kind": "transport",
+          "priority": 9,
+          "representation": "existing-proxy",
+          "sourceIds": [
+            "osm-hunan-20261114",
+            "station-1977",
+            "local-geography"
+          ],
+          "evidenceNote": "使用现站2026锚点；1977照片只证明落成阶段，不能认证2026广场、站房改造、招牌和附属设施。当前为区域代理。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "以现站作为东侧交通与城市高度变化的观察点。",
+          "historicalPresence": "modern-map-observed",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        },
+        {
+          "id": "martyrs-park",
+          "placeId": "martyrs-tower",
+          "name": "烈士公园／烈士塔区域",
+          "x": 1891.47,
+          "north": 1941.67,
+          "kind": "park",
+          "priority": 10,
+          "representation": "existing-proxy",
+          "sourceIds": [
+            "osm-hunan-20261114",
+            "local-geography"
+          ],
+          "evidenceNote": "现状OSM塔轮廓代表点；未取得逐构件测绘或2026材质状态批准。",
+          "uncertaintyMeters": null,
+          "scopeStatus": "coarse-navigation-anchor; source review pending; no fine reconstruction approval",
+          "description": "将城区公园、塔与湖面读成完整的城市绿地。",
+          "historicalPresence": "modern-map-observed",
+          "coordinateBasis": "existing geographic/epoch anchor; not surveyed historical building position",
+          "visualTarget": {
+            "stage": "whole-city-coarse-composition",
+            "buildingDetailApproved": false,
+            "historicalMaterialApproved": false
+          }
+        }
+      ],
+      "route": [
+        "xiangjiang",
+        "yuelu-mountain",
+        "orange-island",
+        "old-city",
+        "tianxin-area",
+        "yuelu-academy",
+        "aiwan-pavilion",
+        "kaifu-temple",
+        "changsha-new-station",
+        "martyrs-park"
+      ],
+      "notes": [
+        "2026表示本次地图数据库快照，不等于2026每栋建筑现场测绘。",
+        "湖南广电候选有2019外观参照但无已核验城市落点，不为凑数量迁入100km²。文庙坪白盒同样暂不声称已经入城。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "osm-hunan-20261114",
+      "title": "OpenStreetMap contributors / Geofabrik Hunan 2026-11-14",
+      "url": "https://download.geofabrik.de/asia/china/hunan.html",
+      "license": "ODbL 1.0"
+    },
+    {
+      "id": "copernicus-glo30",
+      "title": "Copernicus DEM GLO-30 Public / AWS COG",
+      "url": "https://registry.opendata.aws/copernicus-dem/",
+      "license": "Copernicus DEM licence; retain source attribution"
+    },
+    {
+      "id": "map-1871",
+      "title": "1871《长沙县志》卷二《省城图》",
+      "url": "https://commons.wikimedia.org/wiki/File:City_wall_of_Changsha_in_1871.jpg",
+      "license": "PD-old / PDM; 1871 publication",
+      "localPath": "data/maps/original/changsha-1871-city-wall.jpg"
+    },
+    {
+      "id": "loc-1974",
+      "title": "CIA Chʻang-sha 1974",
+      "url": "https://www.loc.gov/item/75690969/",
+      "license": "US federal government work; LOC default free use/reuse"
+    },
+    {
+      "id": "loc-1975",
+      "title": "CIA Chʻang-sha 1975",
+      "url": "https://www.loc.gov/item/77694737/",
+      "license": "US federal government work; LOC default free use/reuse",
+      "localPath": "dist/assets/maps/h08-preview.jpg"
+    },
+    {
+      "id": "academy-history",
+      "title": "岳麓书院：书院简介（湖南大学）",
+      "url": "https://ylsy.hnu.edu.cn/sygk/syjj.htm",
+      "license": "Text consulted as evidence; no image redistribution asserted"
+    },
+    {
+      "id": "aiwan-history",
+      "title": "爱晚亭（湖南省档案局，2006-09-27）",
+      "url": "https://sdaj.hunan.gov.cn/sdaj/wszt/xxsl/msgj/200609/t20060927_1977764.html",
+      "license": "Text consulted as evidence; no image redistribution asserted"
+    },
+    {
+      "id": "tianxin-rebuild",
+      "title": "长沙古城的见证——天心阁（湖南省档案局，2021-10-27）",
+      "url": "https://sdaj.hunan.gov.cn/sdaj/ggfw/hnts/lyzy/202110/t20211027_20888403.html",
+      "license": "Use only specific destruction/rebuild chronology; other age claims not adopted"
+    },
+    {
+      "id": "orange-landscape",
+      "title": "橘子洲：红韵洲头 山水共生（湖南省文旅厅，2026-09-23）",
+      "url": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202609/t20260923_34070837.html",
+      "license": "Text consulted as evidence; no image redistribution asserted"
+    },
+    {
+      "id": "yuelu-landscape",
+      "title": "岳麓山名胜（湖南省自然资源厅）",
+      "url": "https://zrzyt.hunan.gov.cn/xxgk/qtxx/sxfc/201703/t20170328_4166473.html",
+      "license": "Text consulted for landscape relationships only"
+    },
+    {
+      "id": "kaifu-lineage",
+      "title": "开福寺景观提质改造项目报道（新湖南，2026-09-08）",
+      "url": "https://www.hunantoday.cn/news/xhn/202609/33697000.html",
+      "license": "Secondary report; historical-year condition remains unverified"
+    },
+    {
+      "id": "station-1977",
+      "title": "长沙城建：从“独立”到林立（湖南省政府转载湖南日报，2018-11-01）",
+      "url": "https://www.hunan.gov.cn/hnyw/jdt2/201811/t20181101_5152768.html",
+      "license": "Text consulted for 1977 completion only"
+    },
+    {
+      "id": "local-geography",
+      "title": "现有长沙100km²地理包、按期锚点和地图概化",
+      "url": "https://www.openstreetmap.org/copyright",
+      "localPath": "dist/world/data/geography.json",
+      "license": "Source-feature ODbL; local derived interpretation separately labelled"
+    }
+  ]
+}

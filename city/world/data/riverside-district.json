@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "xiangjiang-two-banks-pilot-v1",
+  "mode": "labeled-inference",
+  "historicalReconstructionClaim": false,
+  "sourceProposalPath": "tooling/city-build/riverside-v1/research/proposed-evidence.json",
+  "sourceProposalSha256": "3907d93aa34e22b2732c8057837dd788c9ac4a1446afd37093758f3ceb9f911a",
+  "sourceReviewRequired": true,
+  "scope": {
+    "internalZMin": 0,
+    "internalZMax": 550,
+    "coreLandwardDepthMeters": 86,
+    "blendDepthMeters": 112,
+    "endBlendMeters": 36,
+    "notes": "Two dry outer banks selected from each era water polygon. All dimensions/layout/materials are art estimates, not surveyed historical site conditions."
+  },
+  "eras": {
+    "1871": {
+      "sourceIds": [
+        "MAP1871",
+        "B01",
+        "B10",
+        "B11",
+        "GEOGRAPHY"
+      ],
+      "frontGroupsEast": 12,
+      "frontGroupsWest": 10,
+      "backGroupsEast": 6,
+      "backGroupsWest": 4,
+      "publicPathOffsetMeters": 29,
+      "streetWidthMeters": 8,
+      "waterContact": "earth-slope-with-finite-stone-steps",
+      "buildingVocabulary": "low timber/plaster/slate type study; early20c cross-period reference only",
+      "modernRailingAllowed": false,
+      "modernParkFurnitureAllowed": false,
+      "mustRetainLabel": "1871沿江片区：区域与材料类型推演，非该段实测复原"
+    },
+    "1975": {
+      "sourceIds": [
+        "MAP1975",
+        "RIVER2020",
+        "SCENIC2023",
+        "GEOGRAPHY"
+      ],
+      "frontGroupsEast": 12,
+      "frontGroupsWest": 10,
+      "backGroupsEast": 5,
+      "backGroupsWest": 4,
+      "publicPathOffsetMeters": 29,
+      "streetWidthMeters": 8,
+      "waterContact": "neutral stone/concrete type study",
+      "buildingVocabulary": "low-rise brick/concrete grouped proxy; no1995scenic-strip features",
+      "modernRailingAllowed": false,
+      "modernParkFurnitureAllowed": false,
+      "mustRetainLabel": "1975沿江片区：区域与材料类型推演，非该段实测复原"
+    },
+    "2026": {
+      "sourceIds": [
+        "GEOGRAPHY",
+        "MODERN_PLATFORM",
+        "PLATFORM_IMG1",
+        "PLATFORM_IMG3",
+        "MODERN_EASTBANK",
+        "EASTBANK_IMG1",
+        "EASTBANK_IMG3"
+      ],
+      "frontGroupsEast": 0,
+      "frontGroupsWest": 0,
+      "publicPathOffsetMeters": 29,
+      "streetWidthMeters": 8,
+      "waterContact": "2024same-city platform/steps/material type approximation",
+      "buildingVocabulary": "bounded modern OSM footprint extrusion with approximate facade, heights without tags remain assumptions",
+      "modernRailingAllowed": true,
+      "modernParkFurnitureAllowed": true,
+      "mustRetainLabel": "2026沿江片区：区域与材料类型推演，非该段实测复原",
+      "fictionalBuildingInfillAllowed": false
+    }
+  },
+  "unknowns": [
+    "exact material and section of this corridor in1871/1975/2026",
+    "historic and current surveyed ground/water height",
+    "individual early-era footprints/roof orientation",
+    "exact2026appearance at this location"
+  ],
+  "prohibitedClaims": [
+    "no third-party photo pixels as runtime textures",
+    "no modern railing/scenic park in1871/1975",
+    "no source river geometry/holes or original DSM edits",
+    "no claim allcityhighdetailcomplete"
+  ],
+  "sourceApproval": {
+    "path": "tooling/city-build/riverside-v1/research/independent-review.json",
+    "sha256": "ba802bf6cf1cfc3df60fe945bb8c9e2d6ffea6f216b23d8add14000666327d62",
+    "decision": "inference-only",
+    "allowedTier": "material",
+    "scope": "three-era bounded typology/material corridor, not exact historic site"
+  },
+  "materialAdoption": {
+    "rightsAudit": {
+      "path": "tooling/city-build/riverside-v1/material-adoption-audit.json",
+      "sha256": "a7834e385a5d8d03ce0b959cb123f71588e5ff6d0f686e662ab889f3a01de1b3"
+    },
+    "scopeAddendum": {
+      "path": "tooling/city-build/riverside-v1/material-scope-addendum.json",
+      "sha256": "1f3d325fe8f041233d30d56e942a1935315f3726086d547f36860c8f575c3aad"
+    },
+    "allowedUse": "Only6frozen-hash CC0 generic art maps; no historical material/physical-scale certification",
+    "texturePhysicalCoverageMeters": null,
+    "authority": "Independent scoped method exception; original historical approvals unchanged"
+  }
+}

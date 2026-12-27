@@ -1,0 +1,62 @@
+#guide-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 18px;
+}
+#guide-tabs button {font-size: 12px;}
+.guide-preview {margin-top: 14px;}
+.guide-preview h3 {font-weight: 500; font-size: 15px; margin: 10px 0 5px;}
+.guide-media {background: #0c1c1b; aspect-ratio: 16/9; display: grid; place-items: center; border-radius: 5px; overflow: hidden;}
+.guide-media:empty {display: none;}
+.guide-media img {display: block; width: 100%; height: 100%; object-fit: contain;}
+.guide-source, .guide-notice {font-size: 11px; line-height: 1.6; color: var(--muted); margin: 7px 0 0;}
+.guide-notice:empty, .guide-source:empty {display: none;}
+#guide-evidence {margin: 6px 0 10px;}
+#guide-enter {width: 100%; text-align: left; font-size: 12px; color: #ecdab0;}
+.guide-places {display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: 12px;}
+.guide-places button {font-size: 11px; line-height: 1.45; padding: 7px; text-align: left;}
+.guide-building-list {margin: 8px 0 0; padding-left: 2.15em; font-size: 12px;}
+.guide-building-list li {padding: 7px 0 8px 3px; border-bottom: 1px solid var(--line); line-height: 1.5;}
+.guide-building-list small {display: block; color: var(--muted); font-size: 10px;}
+
+@media (max-width: 380px) {
+  .guide-places button {padding: 5px;}
+}
+
+.guide-building-list summary {cursor: pointer;}
+.guide-building-list details > p {margin: 6px 0;}
+.building-scene-photo {display: block; width: 100%; max-width: 1050px; height: auto; margin: 8px 0; border-radius: 6px;}
+.guide-building-list .building-dimensions {color: #ecdab0;}
+.guide-building-list details > a {display: block; color: #ecdab0; margin: 6px 0;}
+.guide-building-list details > button {margin: 4px 0;}
+.building-ledger {
+  color-scheme: dark;
+  margin: auto;
+  max-width: 58rem;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: #122622;
+  color: #f0ead9;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+.building-ledger header {margin: 2rem 0 3rem;}
+.building-ledger h1, .building-ledger h2 {line-height: 1.2;}
+.building-ledger h1 {font-size: clamp(1.9rem, 4.8vw, 3.2rem); margin: .4em 0;}
+.building-ledger h2 small, .building-ledger summary small {color: #b8c7bb; font-weight: normal;}
+.building-ledger h2 small {font-size: .68em; margin-left: .5em;}
+.building-ledger a {color: #ecdab0;}
+.building-ledger nav {display: flex; flex-wrap: wrap; gap: 1.3rem;}
+.building-ledger section {margin: 0 0 3rem;}
+.building-ledger ol {padding-left: 1.85rem;}
+.building-ledger ol > li {border-bottom: 1px solid #3a5048; padding: .65rem .3rem;}
+.building-ledger summary {cursor: pointer;}
+.building-ledger summary small {display: inline-block; margin-left: .5rem;}
+.building-ledger details p {margin: .65rem 0;}
+.building-ledger footer {font-size: .85rem; color: #b8c7bb;}
+@media (min-width: 48rem) {
+  .building-ledger main {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem;}
+}
+
+.landmark-study-figure{margin:0}
+.landmark-study-figure img{display:block;width:100%;height:auto}
+.landmark-study-figure figcaption{padding:.8rem 0;color:#ecdab0}
