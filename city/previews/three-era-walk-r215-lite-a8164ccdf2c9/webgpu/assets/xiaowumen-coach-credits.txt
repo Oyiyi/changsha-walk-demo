@@ -1,0 +1,6 @@
+Vintage Bus by vinish.dev
+Source: https://vinish.dev/free-3d-models/buses#models
+Original model: https://vinish-models.pages.dev/buses/vintage-bus.glb
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes: roof luggage and rack removed, simplified mesh, rescaled and repainted as an illustrative parked coach for Xiaowumen.

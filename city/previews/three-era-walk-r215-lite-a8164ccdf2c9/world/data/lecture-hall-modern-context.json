@@ -1,0 +1,70 @@
+{
+  "scope": "present annotated roof trace, source aligned; footprint and historical anchors unknown",
+  "applicableEra": "2026",
+  "historicalPlacementApproved": false,
+  "historical1871Anchor": null,
+  "studyModelPlaced": false,
+  "sourceRoofHeightMeters": null,
+  "providerPrecisionM": 8.47,
+  "projectCrs": "EPSG:32649",
+  "planFigureUrl": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/8dedaaad-e5ba-41fd-a211-aacbb2b98200/content#page=139",
+  "aerialSourceDate": "2025-08-29",
+  "planCornerPixels": [
+    [
+      607,
+      990
+    ],
+    [
+      709,
+      990
+    ],
+    [
+      709,
+      1048
+    ],
+    [
+      607,
+      1048
+    ]
+  ],
+  "planRoofTraceXZ": [
+    [
+      -3200.446,
+      1287.3991
+    ],
+    [
+      -3196.2886,
+      1262.946
+    ],
+    [
+      -3182.3839,
+      1265.31
+    ],
+    [
+      -3186.5413,
+      1289.7631
+    ]
+  ],
+  "planCenterXZ": [
+    -3191.415,
+    1276.3546
+  ],
+  "overheadFitCenterXZ": [
+    -3191.0754,
+    1276.5763
+  ],
+  "apparentAerialCenterPixel": [
+    568.5,
+    289
+  ],
+  "apparentAerialCenterXZ": [
+    -3190.3333,
+    1276.5
+  ],
+  "planVsImageCenterDeltaM": 1.091,
+  "planSpanM": 24.8,
+  "planDepthM": 14.1,
+  "planSpanGridAzimuthDegrees": 9.65,
+  "distanceToMainGateM": 59.82,
+  "quality": "reference; independent siting review pending"
+}

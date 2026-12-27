@@ -1,0 +1,300 @@
+{
+  "schema": "changsha-qing-east-suburbs-reference/v1",
+  "viewEra": "1871",
+  "displayRole": "later-open-road-reference",
+  "historicalBuiltBoundary": null,
+  "historicalRoadGeometry": null,
+  "administrativeBoundary": null,
+  "historicalBuildingsPlaced": false,
+  "referenceRoofscapeChanges": false,
+  "independentHistoricalReview": "pending",
+  "physicalWebGPUFrames": 0,
+  "gazetteer": {
+    "archiveId": "NLC403-312001076107-56800",
+    "archiveFilenameVolume": 10,
+    "printedVolume": 9,
+    "printedEditionYear": 1871,
+    "archivePdfSha256": "02c7862dfaf7f99e730db7dea4c21621aeaf3833297049876d8ea788b8ba87f0",
+    "archiveURL": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NLC403-312001076107-56800_%E9%95%B7%E6%B2%99%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%90%8C%E6%B2%BB10%E5%B9%B4%281871%29_%E5%8D%B7%E4%B8%80%E5%8D%81.pdf",
+    "features": [
+      {
+        "page": 25,
+        "leaf": 34,
+        "crop": [
+          980,
+          190,
+          1840,
+          1450
+        ],
+        "filename": "east-public-lands.jpg",
+        "pageRasterSha256": "63c26ff834387040cf7531838ad8d12f5d7689358d9197ecc15ae14bf52acede",
+        "item": "保路堂",
+        "observation": "东侧小吴、浏阳两门以及南、北门外皆有取土的官地和墓地。条目记乾隆、嘉庆禁例，并说同治五年城中提出保路堂条款。",
+        "publishedCropSha256": "c06db6055a2dbbf809e62b8d093489afc996e0b2d8d5295460e3c3c148cb9aa1"
+      },
+      {
+        "page": 26,
+        "leaf": 35,
+        "crop": [
+          450,
+          190,
+          1180,
+          1450
+        ],
+        "filename": "east-longdong-deed.jpg",
+        "pageRasterSha256": "0af37cc5219e716dd461ed1e6d5cb6837a005e2b962794413ba97d94bf0dd178",
+        "item": "漏泽园",
+        "observation": "康熙五十三年条记小吴门外龙洞坡大路两旁有地，另记一块荒园地。此为较早契地，无法锁定 1871 年的房屋与道路宽度。",
+        "publishedCropSha256": "22c38bef63c3d6d3dc2849e52de1254e0cd9c8feca2c0a555cadb468f0d5389c"
+      }
+    ],
+    "pageRasterCommand": "pdftoppm -f 25 -l 27 -scale-to 2000 -jpeg -jpegopt quality=92 1871-volume-9.pdf leaf",
+    "coordinatesSupplied": false,
+    "establishmentDatesDistinctFromPrintYear": true
+  },
+  "observedRoads": [
+    {
+      "id": "xiaowu",
+      "label": "小吴门外",
+      "referenceLayerYear": 1911,
+      "isOpen": true,
+      "gateReferencePixels": [
+        830,
+        791
+      ],
+      "gateReferenceXZ": [
+        1089.82,
+        -830.54
+      ],
+      "pixels": [
+        [
+          827,
+          793
+        ],
+        [
+          846,
+          800
+        ],
+        [
+          883,
+          810
+        ],
+        [
+          910,
+          820
+        ],
+        [
+          931,
+          826
+        ],
+        [
+          969,
+          833
+        ]
+      ],
+      "segmentsXZ": [
+        [
+          1083.57,
+          -826.25
+        ],
+        [
+          1123.83,
+          -812.23
+        ],
+        [
+          1202.11,
+          -792.55
+        ],
+        [
+          1259.33,
+          -772.52
+        ],
+        [
+          1303.78,
+          -760.67
+        ],
+        [
+          1384.06,
+          -747.31
+        ]
+      ],
+      "displayLengthM": 311.36
+    },
+    {
+      "id": "liuyang",
+      "label": "浏阳门外",
+      "referenceLayerYear": 1911,
+      "isOpen": true,
+      "gateReferencePixels": [
+        912,
+        1216
+      ],
+      "gateReferenceXZ": [
+        1277.11,
+        57.28
+      ],
+      "pixels": [
+        [
+          918,
+          1214
+        ],
+        [
+          935,
+          1225
+        ],
+        [
+          960,
+          1246
+        ],
+        [
+          978,
+          1260
+        ],
+        [
+          993,
+          1271
+        ],
+        [
+          1015,
+          1283
+        ]
+      ],
+      "segmentsXZ": [
+        [
+          1289.68,
+          52.88
+        ],
+        [
+          1325.87,
+          75.35
+        ],
+        [
+          1379.26,
+          118.5
+        ],
+        [
+          1417.66,
+          147.22
+        ],
+        [
+          1449.64,
+          169.75
+        ],
+        [
+          1496.39,
+          194.15
+        ]
+      ],
+      "displayLengthM": 251.05
+    }
+  ],
+  "nearestSampleDistanceBetweenRoadsM": 805.74,
+  "laterMap": {
+    "publishedLayerYear": 1911,
+    "url": "https://gis.sinica.edu.tw/showwmts/index.php?l=Changsha_10K_1911&s=yangtze_river",
+    "tileIndexSha256": "cf1c423a8b29593a9abef571f06966348d6ad54361146cab76cd67ef462e5161",
+    "gateControlsSha256": "4b1fbf7e0a455842b2da55f8bd95ec8c3035b441eb08e3c9ec14d42a4b997823",
+    "rawTilesPublished": false,
+    "tilesRead": [
+      {
+        "x": 53335,
+        "y": 27413,
+        "bytes": 70857,
+        "sha256": "61f3afa42f6f09d9e5fcb59aa5da3b308d28da6f7505383a352342bfac618316"
+      },
+      {
+        "x": 53335,
+        "y": 27414,
+        "bytes": 73617,
+        "sha256": "831cce160dfb87d11f6f6026dbc3b0d5ace09fb6f12a2118aadc649f5212512f"
+      },
+      {
+        "x": 53335,
+        "y": 27415,
+        "bytes": 72187,
+        "sha256": "ce20af9503c03afa017e3ac30b4ac3188163f42d0ab1d780811794d96895b1f7"
+      }
+    ],
+    "secondaryLayerURL": "https://gis.sinica.edu.tw/showwmts/index.php?l=Changsha_5.4K&s=yangtze_river",
+    "secondaryLimit": "At Xiaowu the printed compass obscures part of the exterior; the Liuyang window does not resolve the same complete line."
+  },
+  "source1888": {
+    "url": "https://www.loc.gov/resource/g7824am.gct00342/?sp=2",
+    "traceSha256": "2c835276f564d826552f907ef1c32ff41008641cc5952a971198f3520c431b53",
+    "ribbons": {
+      "east-ribbon-upper": {
+        "metresOnSourceChart": 485.9,
+        "sheetPoints": [
+          [
+            2410.743,
+            2495.486
+          ],
+          [
+            2497.886,
+            2483.286
+          ],
+          [
+            2579.8,
+            2479.8
+          ],
+          [
+            2698.314,
+            2471.086
+          ]
+        ]
+      },
+      "east-ribbon-lower": {
+        "metresOnSourceChart": 245.6,
+        "sheetPoints": [
+          [
+            2641.905,
+            2979.752
+          ],
+          [
+            2710.248,
+            2986.762
+          ],
+          [
+            2787.352,
+            2992.019
+          ]
+        ]
+      }
+    },
+    "transferredToWorld": false,
+    "detailPlates": [
+      {
+        "file": "east-1888-north.jpg",
+        "crop": [
+          550,
+          1160,
+          950,
+          1450
+        ],
+        "sourceSha256": "a3b19b489672b95fef87c65243d7e334d36b3162fc5a23419a3d757e0ecc04a1",
+        "publishedCropSha256": "bf6f0812a520708a81b9222b1524f2a71e4c529455a12b49f3668b44e80add38"
+      },
+      {
+        "file": "east-1888-south.jpg",
+        "crop": [
+          615,
+          95,
+          968,
+          365
+        ],
+        "sourceSha256": "54439fb24e21f3af1fdaf4c571a14ffbebbfb7d6e4206675d0de9266c2169401",
+        "publishedCropSha256": "99a875dfa6a0eb55c704fbff99283ac332528feff2ebeb623d5e24b7e56e9f8f"
+      }
+    ]
+  },
+  "schematicOffsets": [
+    {
+      "id": "xiaowu",
+      "laterGateWestOf1871WallSchematicM": 411.79
+    },
+    {
+      "id": "liuyang",
+      "laterGateWestOf1871WallSchematicM": 118.66
+    }
+  ]
+}

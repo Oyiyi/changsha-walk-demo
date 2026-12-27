@@ -5,3 +5,5 @@ body>.masthead,body>footer,body>.attribution,body>aside,body>.world-interface>:n
 body[data-compact-walk]>#journey-controls:not([hidden]){bottom:18px;z-index:48}
 #pad{display:none;touch-action:none}#pad button{width:36px;height:35px}
 @media(pointer:coarse),(max-width:720px){#hint{display:none}#pad{display:flex;top:auto;bottom:94px}#visitor{font-size:12px;left:6px;gap:4px;padding:6px}body[data-compact-walk]>#journey-controls:not([hidden]){width:min(320px,93vw)}}
+
+#visitor b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:37vw}#visitor{max-width:98vw}#visitor button,#visitor a{flex:none}

@@ -1,0 +1,1168 @@
+{
+  "schema": "changsha-qing-south-map-reference/v1",
+  "viewEra": "1871",
+  "features": [
+    {
+      "id": "moat-west",
+      "kind": "ditch",
+      "source": "reference-1911",
+      "pixels": [
+        [
+          123,
+          1559
+        ],
+        [
+          149,
+          1561
+        ],
+        [
+          176,
+          1571
+        ],
+        [
+          202,
+          1584
+        ],
+        [
+          232,
+          1592
+        ],
+        [
+          261,
+          1595
+        ],
+        [
+          275,
+          1597
+        ],
+        [
+          311,
+          1588
+        ],
+        [
+          360,
+          1585
+        ],
+        [
+          391,
+          1589
+        ]
+      ],
+      "projectXZ": [
+        [
+          -373.41,
+          803.17
+        ],
+        [
+          -318.56,
+          806.48
+        ],
+        [
+          -261.34,
+          826.51
+        ],
+        [
+          -206.12,
+          852.87
+        ],
+        [
+          -142.65,
+          868.61
+        ],
+        [
+          -81.45,
+          873.91
+        ],
+        [
+          -51.88,
+          877.62
+        ],
+        [
+          23.65,
+          857.53
+        ],
+        [
+          126.79,
+          849.56
+        ],
+        [
+          192.23,
+          856.89
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "moat-east",
+      "kind": "ditch",
+      "source": "reference-1911",
+      "pixels": [
+        [
+          448,
+          1600
+        ],
+        [
+          499,
+          1601
+        ],
+        [
+          550,
+          1602
+        ],
+        [
+          598,
+          1603
+        ],
+        [
+          650,
+          1605
+        ],
+        [
+          680,
+          1608
+        ]
+      ],
+      "projectXZ": [
+        [
+          312.7,
+          877.99
+        ],
+        [
+          420.18,
+          878.34
+        ],
+        [
+          527.66,
+          878.69
+        ],
+        [
+          628.82,
+          879.14
+        ],
+        [
+          738.44,
+          881.54
+        ],
+        [
+          801.75,
+          886.8
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "south-gate-outbound",
+      "kind": "street",
+      "source": "reference-1911",
+      "pixels": [
+        [
+          426,
+          1605
+        ],
+        [
+          424,
+          1614
+        ],
+        [
+          427,
+          1633
+        ],
+        [
+          429,
+          1655
+        ],
+        [
+          433,
+          1678
+        ],
+        [
+          431,
+          1710
+        ],
+        [
+          430,
+          1740
+        ]
+      ],
+      "projectXZ": [
+        [
+          266.52,
+          889.22
+        ],
+        [
+          262.61,
+          908.15
+        ],
+        [
+          269.58,
+          947.87
+        ],
+        [
+          274.54,
+          993.91
+        ],
+        [
+          283.75,
+          1041.98
+        ],
+        [
+          280.63,
+          1109.12
+        ],
+        [
+          279.54,
+          1172.03
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "south-west-cross-street",
+      "kind": "street",
+      "source": "reference-1911",
+      "pixels": [
+        [
+          116,
+          1628
+        ],
+        [
+          152,
+          1627
+        ],
+        [
+          197,
+          1627
+        ],
+        [
+          248,
+          1628
+        ],
+        [
+          301,
+          1628
+        ],
+        [
+          320,
+          1628
+        ],
+        [
+          340,
+          1634
+        ],
+        [
+          362,
+          1642
+        ],
+        [
+          398,
+          1643
+        ],
+        [
+          428,
+          1642
+        ]
+      ],
+      "projectXZ": [
+        [
+          -385.81,
+          948.02
+        ],
+        [
+          -310.0,
+          944.7
+        ],
+        [
+          -215.2,
+          943.16
+        ],
+        [
+          -107.71,
+          943.52
+        ],
+        [
+          3.95,
+          941.7
+        ],
+        [
+          43.98,
+          941.05
+        ],
+        [
+          86.32,
+          952.95
+        ],
+        [
+          132.94,
+          968.96
+        ],
+        [
+          208.82,
+          969.82
+        ],
+        [
+          271.99,
+          966.7
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "south-east-cross-street",
+      "kind": "street",
+      "source": "reference-1911",
+      "pixels": [
+        [
+          434,
+          1642
+        ],
+        [
+          465,
+          1641
+        ],
+        [
+          499,
+          1640
+        ],
+        [
+          513,
+          1649
+        ],
+        [
+          540,
+          1664
+        ]
+      ],
+      "projectXZ": [
+        [
+          284.63,
+          966.5
+        ],
+        [
+          349.91,
+          963.34
+        ],
+        [
+          421.51,
+          960.08
+        ],
+        [
+          451.31,
+          978.46
+        ],
+        [
+          508.71,
+          1008.97
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "river-road-south",
+      "kind": "street",
+      "source": "reference-1911",
+      "pixels": [
+        [
+          117,
+          1561
+        ],
+        [
+          110,
+          1586
+        ],
+        [
+          105,
+          1614
+        ],
+        [
+          94,
+          1641
+        ],
+        [
+          78,
+          1670
+        ],
+        [
+          76,
+          1701
+        ],
+        [
+          75,
+          1732
+        ],
+        [
+          74,
+          1757
+        ],
+        [
+          73,
+          1779
+        ]
+      ],
+      "projectXZ": [
+        [
+          -385.98,
+          807.57
+        ],
+        [
+          -399.88,
+          860.2
+        ],
+        [
+          -409.46,
+          919.06
+        ],
+        [
+          -431.72,
+          976.02
+        ],
+        [
+          -464.45,
+          1037.35
+        ],
+        [
+          -467.61,
+          1102.39
+        ],
+        [
+          -468.67,
+          1167.39
+        ],
+        [
+          -469.92,
+          1219.82
+        ],
+        [
+          -471.28,
+          1265.97
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "south-inland-road",
+      "kind": "street",
+      "source": "reference-1911",
+      "pixels": [
+        [
+          80,
+          1693
+        ],
+        [
+          129,
+          1694
+        ],
+        [
+          184,
+          1695
+        ],
+        [
+          236,
+          1695
+        ],
+        [
+          249,
+          1697
+        ],
+        [
+          269,
+          1695
+        ],
+        [
+          292,
+          1684
+        ],
+        [
+          320,
+          1668
+        ],
+        [
+          339,
+          1642
+        ]
+      ],
+      "projectXZ": [
+        [
+          -459.45,
+          1085.48
+        ],
+        [
+          -356.19,
+          1085.91
+        ],
+        [
+          -240.27,
+          1086.12
+        ],
+        [
+          -130.72,
+          1084.35
+        ],
+        [
+          -103.26,
+          1088.1
+        ],
+        [
+          -61.19,
+          1083.22
+        ],
+        [
+          -13.11,
+          1059.38
+        ],
+        [
+          45.34,
+          1024.89
+        ],
+        [
+          84.48,
+          969.75
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "moat-west",
+      "kind": "ditch",
+      "source": "new-5400",
+      "pixels": [
+        [
+          122,
+          1518
+        ],
+        [
+          147,
+          1519
+        ],
+        [
+          164,
+          1520
+        ],
+        [
+          177,
+          1524
+        ],
+        [
+          201,
+          1541
+        ],
+        [
+          224,
+          1549
+        ],
+        [
+          255,
+          1555
+        ],
+        [
+          291,
+          1567
+        ],
+        [
+          322,
+          1577
+        ],
+        [
+          370,
+          1588
+        ],
+        [
+          410,
+          1596
+        ]
+      ],
+      "projectXZ": [
+        [
+          -376.91,
+          717.28
+        ],
+        [
+          -324.2,
+          718.52
+        ],
+        [
+          -288.36,
+          720.04
+        ],
+        [
+          -260.83,
+          727.98
+        ],
+        [
+          -209.69,
+          762.78
+        ],
+        [
+          -160.96,
+          778.77
+        ],
+        [
+          -95.45,
+          790.28
+        ],
+        [
+          -19.2,
+          814.2
+        ],
+        [
+          46.46,
+          834.1
+        ],
+        [
+          147.96,
+          855.51
+        ],
+        [
+          232.5,
+          870.91
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "moat-east",
+      "kind": "ditch",
+      "source": "new-5400",
+      "pixels": [
+        [
+          435,
+          1604
+        ],
+        [
+          461,
+          1609
+        ],
+        [
+          499,
+          1614
+        ],
+        [
+          544,
+          1620
+        ],
+        [
+          579,
+          1620
+        ],
+        [
+          616,
+          1625
+        ],
+        [
+          642,
+          1614
+        ]
+      ],
+      "projectXZ": [
+        [
+          285.44,
+          886.82
+        ],
+        [
+          340.39,
+          896.41
+        ],
+        [
+          420.62,
+          905.58
+        ],
+        [
+          515.63,
+          916.62
+        ],
+        [
+          589.37,
+          915.42
+        ],
+        [
+          667.49,
+          924.63
+        ],
+        [
+          721.9,
+          900.68
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "south-gate-outbound",
+      "kind": "street",
+      "source": "new-5400",
+      "pixels": [
+        [
+          428,
+          1598
+        ],
+        [
+          427,
+          1610
+        ],
+        [
+          426,
+          1627
+        ],
+        [
+          426,
+          1647
+        ],
+        [
+          427,
+          1660
+        ]
+      ],
+      "projectXZ": [
+        [
+          270.49,
+          874.48
+        ],
+        [
+          268.79,
+          899.67
+        ],
+        [
+          267.27,
+          935.33
+        ],
+        [
+          267.95,
+          977.25
+        ],
+        [
+          270.5,
+          1004.46
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "south-west-cross-street",
+      "kind": "street",
+      "source": "new-5400",
+      "pixels": [
+        [
+          113,
+          1578
+        ],
+        [
+          125,
+          1578
+        ],
+        [
+          139,
+          1582
+        ],
+        [
+          163,
+          1586
+        ],
+        [
+          191,
+          1586
+        ],
+        [
+          236,
+          1586
+        ],
+        [
+          263,
+          1584
+        ],
+        [
+          295,
+          1587
+        ]
+      ],
+      "projectXZ": [
+        [
+          -393.83,
+          843.33
+        ],
+        [
+          -368.55,
+          842.92
+        ],
+        [
+          -338.92,
+          850.83
+        ],
+        [
+          -288.22,
+          858.39
+        ],
+        [
+          -229.23,
+          857.44
+        ],
+        [
+          -134.42,
+          855.9
+        ],
+        [
+          -77.61,
+          850.79
+        ],
+        [
+          -10.09,
+          855.98
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "south-east-cross-street",
+      "kind": "street",
+      "source": "new-5400",
+      "pixels": [
+        [
+          428,
+          1630
+        ],
+        [
+          447,
+          1627
+        ],
+        [
+          470,
+          1622
+        ],
+        [
+          497,
+          1624
+        ],
+        [
+          523,
+          1629
+        ],
+        [
+          541,
+          1632
+        ],
+        [
+          578,
+          1634
+        ],
+        [
+          603,
+          1636
+        ],
+        [
+          634,
+          1638
+        ]
+      ],
+      "projectXZ": [
+        [
+          271.58,
+          941.55
+        ],
+        [
+          311.51,
+          934.61
+        ],
+        [
+          359.8,
+          923.35
+        ],
+        [
+          416.75,
+          926.61
+        ],
+        [
+          471.7,
+          936.2
+        ],
+        [
+          509.72,
+          941.87
+        ],
+        [
+          587.74,
+          944.79
+        ],
+        [
+          640.48,
+          948.13
+        ],
+        [
+          705.86,
+          951.26
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    },
+    {
+      "id": "river-road-south",
+      "kind": "street",
+      "source": "new-5400",
+      "pixels": [
+        [
+          105,
+          1502
+        ],
+        [
+          105,
+          1528
+        ],
+        [
+          99,
+          1556
+        ],
+        [
+          91,
+          1588
+        ],
+        [
+          86,
+          1614
+        ]
+      ],
+      "projectXZ": [
+        [
+          -413.27,
+          684.33
+        ],
+        [
+          -412.38,
+          738.82
+        ],
+        [
+          -424.07,
+          797.7
+        ],
+        [
+          -439.84,
+          865.04
+        ],
+        [
+          -449.49,
+          919.71
+        ]
+      ],
+      "open": true,
+      "waterOrLandMayDifferByEra": true
+    }
+  ],
+  "sources": {
+    "reference-1911": {
+      "url": "https://gis.sinica.edu.tw/showwmts/index.php?l=Changsha_10K_1911&s=yangtze_river",
+      "layerId": "Changsha_10K_1911",
+      "zoom": 16,
+      "tileOriginXY": [
+        53332,
+        27410
+      ],
+      "sourceTiles": [
+        {
+          "x": 53332,
+          "y": 27416,
+          "bytes": 98866,
+          "sha256": "7ef5fe3723c95c06e9aa637634afc80a6d48d7c1521daddf12a8359d02269d04"
+        },
+        {
+          "x": 53333,
+          "y": 27416,
+          "bytes": 108025,
+          "sha256": "0507448ba52d1312872c16f57909ebb51ba4e97f210888f0dfb847acb462bcd4"
+        },
+        {
+          "x": 53334,
+          "y": 27416,
+          "bytes": 108186,
+          "sha256": "0c3dc90107c6a0709dd5e27cb7ef4cc91f193e583c6ae8cea671912ed95cc7b0"
+        }
+      ],
+      "date": 1911,
+      "rawPixelsPublished": false,
+      "ageBasis": "published layer label"
+    },
+    "new-5400": {
+      "url": "https://gis.sinica.edu.tw/showwmts/index.php?l=Changsha_5.4K&s=yangtze_river",
+      "layerId": "Changsha_5.4K",
+      "zoom": 16,
+      "tileOriginXY": [
+        53332,
+        27410
+      ],
+      "sourceTiles": [
+        {
+          "x": 53332,
+          "y": 27415,
+          "bytes": 136856,
+          "sha256": "8e27aba06d670c3565e976ebc78e08de43f452b65eb076c6b5fbb7b790fc74dd"
+        },
+        {
+          "x": 53332,
+          "y": 27416,
+          "bytes": 103573,
+          "sha256": "45bcbce2dfe7d6690b1202799926e513480b1dd91452b2122b81ed5d06abe868"
+        },
+        {
+          "x": 53333,
+          "y": 27416,
+          "bytes": 136985,
+          "sha256": "0f5990adf5b55e9f871bf4d1250dd89d4e1f9cc66b1af5c3e43086c4e32b840d"
+        },
+        {
+          "x": 53334,
+          "y": 27416,
+          "bytes": 145029,
+          "sha256": "e39621c4cdc4d11ce8e415411a642d64c61b0e149c8a22be2ca72d800c28fe6f"
+        }
+      ],
+      "date": null,
+      "rawPixelsPublished": false,
+      "ageBasis": "late-Qing/early-Republic catalogue; survey date unknown"
+    }
+  },
+  "comparison": {
+    "moat-west": {
+      "medianMapOffsetM": 78.0,
+      "maximumMapOffsetM": 93.2,
+      "scope": "nearest strokes in later atlas, values include segment endpoint differences"
+    },
+    "moat-east": {
+      "medianMapOffsetM": 33.8,
+      "maximumMapOffsetM": 81.0,
+      "scope": "nearest strokes in later atlas, values include segment endpoint differences"
+    },
+    "south-gate-outbound": {
+      "medianMapOffsetM": 5.2,
+      "maximumMapOffsetM": 167.8,
+      "scope": "nearest strokes in later atlas, values include segment endpoint differences"
+    }
+  },
+  "picksSha256": "4eb51d80e1a519efd4e6a84e08bb81f2df9a7219be133dc30b9c43ccb001d40c",
+  "sourceText": {
+    "wards": [
+      {
+        "number": 4,
+        "jiaqingPage": 25,
+        "guangxuPage": 16,
+        "jiaqing": [
+          "金鸡桥街",
+          "醴陵坡街",
+          "简家桥",
+          "上碧湘街"
+        ],
+        "guangxu": [
+          "中黄道街",
+          "里仁街",
+          "湘后街",
+          "上碧湘街"
+        ]
+      },
+      {
+        "number": 5,
+        "jiaqingPage": 26,
+        "guangxuPage": 16,
+        "jiaqing": [
+          "社坛岭街",
+          "陶公祠街",
+          "大椿桥街",
+          "沙湖桥街"
+        ],
+        "guangxu": [
+          "礼贤街",
+          "惜阴街",
+          "天鹅塘巷",
+          "城南书院街"
+        ]
+      },
+      {
+        "number": 6,
+        "jiaqingPage": 26,
+        "guangxuPage": 16,
+        "jiaqing": [
+          "南湖港街",
+          "马援巷",
+          "灵官渡巷"
+        ],
+        "guangxu": [
+          "灵官渡巷",
+          "南湖港街",
+          "马援巷"
+        ]
+      },
+      {
+        "number": 7,
+        "jiaqingPage": 26,
+        "guangxuPage": 16,
+        "jiaqing": [
+          "费家巷",
+          "雨坛坪街",
+          "下碧湘街"
+        ],
+        "guangxu": [
+          "费家巷",
+          "雨坛坪",
+          "下碧湘街"
+        ]
+      },
+      {
+        "number": 8,
+        "jiaqingPage": 26,
+        "guangxuPage": 17,
+        "jiaqing": [
+          "灵官渡河街",
+          "晏公庙河街",
+          "煤码头河街",
+          "西湖桥河街",
+          "姚家巷"
+        ],
+        "guangxu": [
+          "灵官渡河街",
+          "晏公庙河街",
+          "煤码头河街",
+          "西湖桥河街",
+          "姚家巷"
+        ]
+      },
+      {
+        "number": 9,
+        "jiaqingPage": 26,
+        "guangxuPage": 17,
+        "jiaqing": [
+          "半边街",
+          "德润街",
+          "小西门河街",
+          "义渡街",
+          "大西门河街"
+        ],
+        "guangxu": [
+          "半边街",
+          "德润街",
+          "小西门河街",
+          "义渡街",
+          "大西门河街"
+        ]
+      }
+    ],
+    "administrative": [
+      "城外九铺大西门河街分属长沙县和善化县，北属长沙，南属善化。",
+      "城外九铺大西门河街仍记北长南善。",
+      "城内十铺大西门正街也记同样的县界方向。保留它和城外大西门河街各自的名称。"
+    ],
+    "mapsComparedInSourceSpaceOnly": [
+      1888
+    ],
+    "sourceUrl": "/city/previews/qing-shanhua-south-r1/index.html"
+  },
+  "builtBoundary": null,
+  "administrativeBoundary": null,
+  "historicalRoadGeometry": null,
+  "metricGeoreferencingFor1871Accepted": false,
+  "independentSpatialReview": "pending",
+  "claims": "Map registration reference only. No extrapolation or equivalence to 1871 streets."
+}

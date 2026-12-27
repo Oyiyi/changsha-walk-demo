@@ -1,0 +1,107 @@
+{
+  "schema": "modern-ground-class-atlas/v1",
+  "eraId": "2026",
+  "snapshotDate": "2026-11-14",
+  "sourceReviewSha256": "f200d6cae5711a67f1c29e147de21c5f0f137a040053db6b2e2c6b2926397b8d",
+  "size": 1024,
+  "domain": [
+    -30000,
+    -30000,
+    30000,
+    30000
+  ],
+  "metresPerPixel": 58.59375,
+  "classCount": 7,
+  "classes": [
+    "unknown/water-cleared",
+    "construction/brownfield",
+    "residential/garages",
+    "industrial",
+    "commercial/retail",
+    "railway",
+    "education",
+    "civic/institution"
+  ],
+  "palette": [
+    "#000000",
+    "#a99b87",
+    "#b8b1a0",
+    "#9ca6a5",
+    "#b6b0a8",
+    "#8f9696",
+    "#a8b5a3",
+    "#b8b49d"
+  ],
+  "paletteMeaning": "ART colours only, not measured albedo, historical paving or satellite colour",
+  "atlasSha256": "2373d8a763fd07c65928e6c97c10cd640aa09d1f4b8b0d83526bdf26a320c7b1",
+  "axis": "x east, z minus UTM north; row0=zmin; DataTexture flipY=false; PNG row0=north",
+  "projection": {
+    "crs": "EPSG:32649",
+    "originWgs84": [
+      112.968,
+      28.195
+    ],
+    "source": "scripts/maps/common.py Snyder series, local centimetre rounding"
+  },
+  "precedence": "higher class number wins; stable source ID order within same class; mapped water overrides all classes to0",
+  "waterExclusion": {
+    "method": "source polygon centre fill plus all outer/inner edge cells with one-pixel Chebyshev guard",
+    "pixelM": 58.59375,
+    "selectionCount": 4881,
+    "holesProcessed": 173,
+    "landSamplesCleared": 10311,
+    "conservativeUnknownFringe": true,
+    "liveHostWaterCompletenessCertified": false
+  },
+  "sourceCounts": {
+    "0": 35,
+    "1": 675,
+    "2": 7037,
+    "3": 2489,
+    "4": 1291,
+    "5": 39,
+    "6": 1032,
+    "7": 245
+  },
+  "selectedCounts": {
+    "1": 536,
+    "2": 5613,
+    "3": 1626,
+    "4": 1083,
+    "5": 24,
+    "6": 782,
+    "7": 180
+  },
+  "histogram": [
+    913154,
+    12455,
+    65853,
+    31595,
+    9235,
+    1311,
+    13594,
+    1379
+  ],
+  "knownSampleAreaKm2": 464.9345397949219,
+  "sourceInputs": [
+    {
+      "path": "tooling/city-build/modern-extent-20261119/observed-landuse-unclipped.geojson",
+      "bytes": 12798987,
+      "sha256": "67e0187c8906d3542201c64f4f30f48fdc149e2d71058b71c64d5fe82dced696"
+    },
+    {
+      "path": "tooling/city-build/modern-extent-20261119/observed-water-unclipped.geojson",
+      "bytes": 10497437,
+      "sha256": "8e1fbfe2efbd1ed3c08cdf5630824fd7dc5fa1571d1ea6b4d8c598a42e8c71c7"
+    },
+    {
+      "path": "tooling/city-build/modern-extent-20261119/independent-review/review.json",
+      "bytes": 13504,
+      "sha256": "f200d6cae5711a67f1c29e147de21c5f0f137a040053db6b2e2c6b2926397b8d"
+    }
+  ],
+  "completeLandcover": false,
+  "completeCityBoundary": false,
+  "historicalSurface": false,
+  "mainAdopted": false
+}

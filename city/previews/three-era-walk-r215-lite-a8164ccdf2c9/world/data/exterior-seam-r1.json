@@ -1,0 +1,731 @@
+{
+  "era": "2026",
+  "sectorIndexSha256": "7755ddc2b8e4d60e8931bc5c1d3d94fa3aa865cc224b10a661c5edfb3e307fdf",
+  "gridSha256": "8bdc1dfd7a230b912a02f2adc903c831d9e5cdad383d50ffe209b4cbe52e002b",
+  "gridBytes": 637476,
+  "sites": [
+    {
+      "id": "east",
+      "groundBounds": [
+        5000,
+        1450,
+        5550,
+        2000
+      ],
+      "sourceUrl": "tiles/10_3_0.json",
+      "sourceSha256": "d702e322e85f8327fd2fda97e88802a11a35e65a61d8b076574dd839a2147068",
+      "sourceBytes": 80614,
+      "selection": [
+        {
+          "id": "way/273732723",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273909857",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273910867",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273910868",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273910870",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273910872",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273910873",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273910875",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273910876",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930062",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930064",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930065",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930066",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930067",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930068",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930069",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930071",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930072",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930073",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930074",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/273930075",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/286929873",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/286929876",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/286929887",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/286929894",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/286929907",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/286929928",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/403520036",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/403839897",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/403839934",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/403840081",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/643101748",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/643101780",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962641",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962642",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962643",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962644",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962645",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962646",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962647",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962648",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962649",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962650",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962651",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962652",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962653",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962654",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962655",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962656",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962657",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962658",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962659",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962662",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962663",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962664",
+          "sector": "east",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1466962665",
+          "sector": "east",
+          "basis": "art_estimate"
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "groundBounds": [
+        1950,
+        5000,
+        2550,
+        6050
+      ],
+      "sourceUrl": "tiles/4_11_0.json",
+      "sourceSha256": "aacc70fe6fa2066b76a9f1bdecd29c9adaa8bfafd321a93bee7a4ce825e277d5",
+      "sourceBytes": 123278,
+      "selection": [
+        {
+          "id": "way/646706196",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741120",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741121",
+          "sector": "south",
+          "basis": "levels_inferred"
+        },
+        {
+          "id": "way/646741122",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741123",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741124",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741126",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741128",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741129",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741131",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741132",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741133",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741134",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741135",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741136",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741137",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741138",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741139",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741140",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741141",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741164",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646741185",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745376",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745377",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745379",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745381",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745382",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745384",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745385",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745388",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745389",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745391",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745396",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745398",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745399",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745400",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745402",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745403",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745405",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745406",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745408",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745409",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745410",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745412",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745413",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745415",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745416",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745417",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745419",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745420",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745422",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745423",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745425",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745426",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745427",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/646745449",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/647735312",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1091505642",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1091505643",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1460479967",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1471987917",
+          "sector": "south",
+          "basis": "map_tag"
+        },
+        {
+          "id": "way/1493853403",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1499549130",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1499621825",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1499621830",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1499621831",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1499621832",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1499621834",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1499621835",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1508127519",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1508127520",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1508746639",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1509418895",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1509418904",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1509678007",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1509678008",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1509678016",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1509678017",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1510252143",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1510252144",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1510445639",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1510445640",
+          "sector": "south",
+          "basis": "art_estimate"
+        },
+        {
+          "id": "way/1510446528",
+          "sector": "south",
+          "basis": "art_estimate"
+        }
+      ]
+    }
+  ]
+}

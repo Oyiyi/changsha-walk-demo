@@ -1,0 +1,142 @@
+{
+  "schema": "changsha-meixi-roof-massing/v1",
+  "era": "2026",
+  "scaleEvidenceSha256": "ab2559828146d55d8907d099a85ee2933288a096887cda0a6e3decfb6baba825",
+  "sourceImageCaptureDate": "2025-04-14",
+  "finePlacementApproved": false,
+  "buildings": [
+    {
+      "key": "grand",
+      "id": "way/916074012",
+      "label": "大剧院",
+      "originalHeightM": 13.065139726517987,
+      "roofAboveDrawnGradeM": [
+        50.1,
+        52.16
+      ],
+      "lowerDrawnGradeRoofM": 52.16,
+      "contractorMarkM": 59.9,
+      "absoluteDatum": null,
+      "drawing": "grand-elev-03",
+      "artEaveM": 17,
+      "artRidges": [
+        {
+          "xz": [
+            -6488.0,
+            -367.5
+          ],
+          "radiusM": 32,
+          "weight": 1
+        },
+        {
+          "xz": [
+            -6376.0,
+            -447.0
+          ],
+          "radiusM": 28,
+          "weight": 0.99
+        },
+        {
+          "xz": [
+            -6460.0,
+            -463.5
+          ],
+          "radiusM": 24,
+          "weight": 0.82
+        },
+        {
+          "xz": [
+            -6387.5,
+            -359.0
+          ],
+          "radiusM": 19,
+          "weight": 0.63
+        }
+      ]
+    },
+    {
+      "key": "museum",
+      "id": "way/916074015",
+      "label": "当代艺术馆",
+      "originalHeightM": 13.182330041467754,
+      "roofAboveDrawnGradeM": [
+        35.2,
+        35.46
+      ],
+      "lowerDrawnGradeRoofM": 35.46,
+      "contractorMarkM": 42.5,
+      "absoluteDatum": null,
+      "drawing": "museum-section-01",
+      "artEaveM": 10,
+      "artRidges": [
+        {
+          "xz": [
+            -6618.5,
+            -503.0
+          ],
+          "radiusM": 28,
+          "weight": 1
+        },
+        {
+          "xz": [
+            -6528.5,
+            -448.5
+          ],
+          "radiusM": 24,
+          "weight": 0.82
+        },
+        {
+          "xz": [
+            -6585.5,
+            -422.0
+          ],
+          "radiusM": 19,
+          "weight": 0.81
+        }
+      ]
+    },
+    {
+      "key": "small",
+      "id": "way/916074013",
+      "label": "小剧场",
+      "originalHeightM": 12.94794941156822,
+      "roofAboveDrawnGradeM": [
+        17.15,
+        22.27
+      ],
+      "lowerDrawnGradeRoofM": 22.27,
+      "contractorMarkM": 22.5,
+      "absoluteDatum": null,
+      "drawing": "small-section-01",
+      "artEaveM": 5.9,
+      "artRidges": [
+        {
+          "xz": [
+            -6635.0,
+            -323.0
+          ],
+          "radiusM": 24,
+          "weight": 1
+        },
+        {
+          "xz": [
+            -6627.5,
+            -361.0
+          ],
+          "radiusM": 20,
+          "weight": 0.9
+        },
+        {
+          "xz": [
+            -6655.5,
+            -379.5
+          ],
+          "radiusM": 14,
+          "weight": 0.55
+        }
+      ]
+    }
+  ],
+  "ground": "Keep the existing area-weighted modern terrain proxy",
+  "surface": "Near-white GRC and dark glazing expressed as art materials for this prototype"
+}
