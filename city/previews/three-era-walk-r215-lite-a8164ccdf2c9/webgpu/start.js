@@ -1,6 +1,12 @@
 // Normalise the decoded size for CDN responses, preserving the original file hashes.
 const originalFetch=window.fetch.bind(window);
 window.fetch=async(...args)=>{
+ const paths={
+  '/world-ifs-adoption.json':'ifs-t1.json',
+  '/world-ifs-t2-adoption.json':'ifs-t2.json',
+  '/continuous-assets/GOAL-LANDMARK-2026-IFS-T2-EXTERIOR/asset.glb':'ifs-t2.glb'
+ };
+ if(typeof args[0]==='string'&&Object.hasOwn(paths,args[0]))args[0]=new URL(paths[args[0]],location.href);
  const r=await originalFetch(...args);
  if(!r.ok||!r.body||(!r.headers.has('content-encoding')&&r.headers.has('content-length')))return r;
  const bytes=await r.arrayBuffer(),headers=new Headers(r.headers);
