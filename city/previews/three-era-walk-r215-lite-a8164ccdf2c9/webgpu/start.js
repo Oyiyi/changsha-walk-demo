@@ -37,14 +37,14 @@ else{
  for(const [key,name] of [['w','↑'],['a','←'],['s','↓'],['d','→']]){
   const b=document.createElement('button');b.textContent=name;
   const send=type=>document.querySelector('#world').dispatchEvent(new KeyboardEvent(type,{code:'Key'+key.toUpperCase(),key,bubbles:true}));
-  b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);send('keydown')};
+  b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);send('keydown')};
   b.onlostpointercapture=()=>send('keyup');pad.append(b);
  }
  document.body.append(pad);
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=4453ee581361749d');
+   await import('./walk.js?v=e013d51a59e1113a');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
