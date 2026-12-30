@@ -29,17 +29,27 @@ else{
  const [reset,share]=menu.querySelectorAll('button');
  if(route==='2026-15'&&new URL(first).searchParams.get('sky')==='dusk')routes[route]+='&sky=dusk';
  if(route==='2026-04'){
-   const dest=new URL(first),side=dest.searchParams.get('academy')==='banxue';
-   if(side){
-     const q=new URLSearchParams(routes[route]);
-     q.set('focus','yuelu-lecture-side-walk');
-     routes[route]='?'+q;
-     dest.searchParams.delete('academy');
-     menu.querySelector('b').textContent='岳麓书院 · 半学斋';
-   }else dest.searchParams.set('academy','banxue');
-   const link=document.createElement('a');
-   link.href=dest.href;link.textContent=side?'回书院主线':'走半学斋';
-   menu.insertBefore(link,reset);
+   const paths=[
+     ['','书院主线','yuelu-modern-gate-through-walk'],
+     ['dacheng','文庙大成殿','yuelu-dacheng-court-walk'],
+     ['library','二门至御书楼','yuelu-library-court-walk'],
+     ['ponds','御书楼双池','yuelu-library-ponds-walk'],
+     ['banxue','半学斋','yuelu-lecture-side-walk']
+   ];
+   const dest=new URL(first),current=paths.find(([key])=>key===dest.searchParams.get('academy'))||paths[0];
+   const q=new URLSearchParams(routes[route]);
+   q.set('focus',current[2]);
+   routes[route]='?'+q;
+   const picker=document.createElement('select');
+   picker.setAttribute('aria-label','切换书院路线');
+   picker.style.cssText='color:#ffe0a6;background:#193838;border:1px solid #748878;border-radius:6px;padding:6px;font:inherit;cursor:pointer';
+   for(const [key,label] of paths)picker.add(new Option(label,key,false,key===current[0]));
+   picker.onchange=()=>{
+     if(picker.value)dest.searchParams.set('academy',picker.value);
+     else dest.searchParams.delete('academy');
+     location.assign(dest.href);
+   };
+   menu.insertBefore(picker,reset);
    menu.style.flexWrap='wrap';menu.style.maxWidth='calc(100vw - 42px)';
  }
  if(route==='2026-12'){
@@ -119,7 +129,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=7bfb302ee20988af');
+   await import('./walk.js?v=a2e00d2ec4da4fcc');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
