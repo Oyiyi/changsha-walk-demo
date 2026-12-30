@@ -31,6 +31,7 @@ else{
  if(route==='2026-04'){
    const paths=[
      ['','书院主线','yuelu-modern-gate-through-walk'],
+     ['yinma','饮马池北岸与西岸','yuelu-modern-gate-through-walk'],
      ['dacheng','文庙大成殿','yuelu-dacheng-court-walk'],
      ['library','二门至御书楼','yuelu-library-court-walk'],
      ['ponds','御书楼双池','yuelu-library-ponds-walk'],
@@ -39,6 +40,7 @@ else{
    const dest=new URL(first),current=paths.find(([key])=>key===dest.searchParams.get('academy'))||paths[0];
    const q=new URLSearchParams(routes[route]);
    q.set('focus',current[2]);
+   if(current[0]==='yinma')q.set('academy','yinma');
    routes[route]='?'+q;
    const picker=document.createElement('select');
    picker.setAttribute('aria-label','切换书院路线');
@@ -129,7 +131,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=b412cb1678db9adf');
+   await import('./walk.js?v=d8f178d6cc3ddc5f');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
