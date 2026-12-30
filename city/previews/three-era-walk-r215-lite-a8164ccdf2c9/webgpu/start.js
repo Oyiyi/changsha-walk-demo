@@ -28,6 +28,18 @@ else{
  menu.querySelector('a').href=home.href+'#'+new URLSearchParams(routes[route]).get('era');
  const [reset,share]=menu.querySelectorAll('button');
  if(route==='2026-15'&&new URL(first).searchParams.get('sky')==='dusk')routes[route]+='&sky=dusk';
+ if(route==='2026-12'){
+   const target=new URL(first),west=target.searchParams.get('schoolPath')==='west';
+   if(west){
+     routes[route]+='&schoolPath=west';
+     target.searchParams.delete('schoolPath');
+     menu.querySelector('b').textContent='第一师范 · 书院路';
+   }else target.searchParams.set('schoolPath','west');
+   const branch=document.createElement('a');
+   branch.href=target.href;branch.textContent=west?'进校园':'走书院路';
+   menu.insertBefore(branch,reset);
+   menu.style.flexWrap='wrap';menu.style.maxWidth='calc(100vw - 42px)';
+ }
  if(route==='2026-06'){
    const target=new URL(first),east=target.searchParams.get('ifsRoute')==='east';
    const full=target.searchParams.get('ifsRoute')==='full';
@@ -83,7 +95,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=31113a8cc77099c0');
+   await import('./walk.js?v=14dd0846b831856a');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
