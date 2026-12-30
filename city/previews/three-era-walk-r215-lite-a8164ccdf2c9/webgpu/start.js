@@ -28,6 +28,22 @@ else{
  menu.querySelector('a').href=home.href+'#'+new URLSearchParams(routes[route]).get('era');
  const [reset,share]=menu.querySelectorAll('button');
  if(route==='2026-15'&&new URL(first).searchParams.get('sky')==='dusk')routes[route]+='&sky=dusk';
+ if(route==='2026-06'){
+   const target=new URL(first),east=target.searchParams.get('ifsRoute')==='east';
+   if(east){
+     const q=new URLSearchParams(routes[route]);
+     q.set('ifsEastFrontage','caie-r1');q.set('focus','ifs-east-street-walk');
+     routes[route]='?'+q;
+     target.searchParams.delete('ifsRoute');
+   }else target.searchParams.set('ifsRoute','east');
+   const branch=document.createElement('a');
+   branch.href=target.href;
+   branch.textContent=east?'走黄兴中路':'走蔡锷中路';
+   menu.querySelector('b').textContent=east?'国金中心 · 东段':'国金中心 · 西段';
+   menu.insertBefore(branch,reset);
+   menu.style.flexWrap='wrap';
+   menu.style.maxWidth='calc(100vw - 42px)';
+ }
  if(route==='2026-08'){
    const target=new URL(first),south=target.searchParams.get('stationRoute')==='plaza';
    if(south){
@@ -60,7 +76,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=0220f064d25d616b');
+   await import('./walk.js?v=eff973cd86fe255b');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
