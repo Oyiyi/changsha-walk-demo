@@ -68,6 +68,30 @@ else{
    menu.insertBefore(picker,reset);
    menu.style.flexWrap='wrap';menu.style.maxWidth='calc(100vw - 42px)';
  }
+ if(route==='2026-13'){
+   const stops=[
+     ['main','金鹰大厦','hunan-broadcasting-forecourt'],
+     ['expo','会展中心','hbs-area-expo-south-plaza'],
+     ['tower','金鹰阁','hbs-area-jinyingge'],
+     ['shops','安康路','hbs-area-jinyingge-ankang']
+   ];
+   const active=stops.find(([key])=>key===new URL(first).searchParams.get('hbsView'))||stops[0];
+   const q=new URLSearchParams(routes[route]);
+   q.set('focus',active[2]);
+   if(active[0]==='expo')q.set('expoAt','entry');
+   if(active[0]==='shops')q.set('ankangAt','shops');
+   routes[route]='?'+q;
+   menu.querySelector('b').textContent='2026 · '+active[1];
+   for(const stop of stops){
+     if(stop===active)continue;
+     const target=new URL(first),link=document.createElement('a');
+     if(stop===stops[0])target.searchParams.delete('hbsView');
+     else target.searchParams.set('hbsView',stop[0]);
+     link.href=target.href;link.textContent=stop[1];
+     menu.insertBefore(link,reset);
+   }
+   menu.style.flexWrap='wrap';menu.style.maxWidth='calc(100vw - 42px)';
+ }
  if(route==='2026-12'){
    const target=new URL(first),west=target.searchParams.get('schoolPath')==='west';
    if(west){
@@ -145,7 +169,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=0cc3f142b5dc75a8');
+   await import('./walk.js?v=3a80c9b326ae174b');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
