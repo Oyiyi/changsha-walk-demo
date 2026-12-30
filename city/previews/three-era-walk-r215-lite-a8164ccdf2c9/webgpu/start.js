@@ -30,6 +30,10 @@ else{
  if(route==='2026-15'&&new URL(first).searchParams.get('sky')==='dusk')routes[route]+='&sky=dusk';
  if(route==='2026-06'){
    const target=new URL(first),east=target.searchParams.get('ifsRoute')==='east';
+   const full=target.searchParams.get('ifsRoute')==='full';
+   const all=new URL(first);all.searchParams.set('ifsRoute','full');
+   routes[route]+='&ifsEastFrontage=caie-r1';
+   if(full)routes[route]=routes[route].replace('ifsStreetRoute=west','ifsStreetRoute=full');
    if(east){
      const q=new URLSearchParams(routes[route]);
      q.set('ifsEastFrontage','caie-r1');q.set('focus','ifs-east-street-walk');
@@ -38,8 +42,11 @@ else{
    }else target.searchParams.set('ifsRoute','east');
    const branch=document.createElement('a');
    branch.href=target.href;
+   if(!full){
+     const both=document.createElement('a');both.href=all.href;both.textContent='走全程';menu.insertBefore(both,reset);
+   }
    branch.textContent=east?'走黄兴中路':'走蔡锷中路';
-   menu.querySelector('b').textContent=east?'国金中心 · 东段':'国金中心 · 西段';
+   menu.querySelector('b').textContent=full?'国金中心 · 全程':east?'国金中心 · 东段':'国金中心 · 西段';
    menu.insertBefore(branch,reset);
    menu.style.flexWrap='wrap';
    menu.style.maxWidth='calc(100vw - 42px)';
@@ -76,7 +83,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=eff973cd86fe255b');
+   await import('./walk.js?v=023be1610c633e8a');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
