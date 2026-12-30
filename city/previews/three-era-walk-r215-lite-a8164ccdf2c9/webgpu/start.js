@@ -28,6 +28,20 @@ else{
  menu.querySelector('a').href=home.href+'#'+new URLSearchParams(routes[route]).get('era');
  const [reset,share]=menu.querySelectorAll('button');
  if(route==='2026-15'&&new URL(first).searchParams.get('sky')==='dusk')routes[route]+='&sky=dusk';
+ if(route==='2026-04'){
+   const dest=new URL(first),side=dest.searchParams.get('academy')==='banxue';
+   if(side){
+     const q=new URLSearchParams(routes[route]);
+     q.set('focus','yuelu-lecture-side-walk');
+     routes[route]='?'+q;
+     dest.searchParams.delete('academy');
+     menu.querySelector('b').textContent='岳麓书院 · 半学斋';
+   }else dest.searchParams.set('academy','banxue');
+   const link=document.createElement('a');
+   link.href=dest.href;link.textContent=side?'回书院主线':'走半学斋';
+   menu.insertBefore(link,reset);
+   menu.style.flexWrap='wrap';menu.style.maxWidth='calc(100vw - 42px)';
+ }
  if(route==='2026-12'){
    const target=new URL(first),west=target.searchParams.get('schoolPath')==='west';
    if(west){
@@ -105,7 +119,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=691e521633e88ede');
+   await import('./walk.js?v=0d904ca2eef4a279');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
