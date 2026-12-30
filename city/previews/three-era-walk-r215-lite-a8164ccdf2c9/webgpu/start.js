@@ -145,7 +145,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=0e2942c9ebbb0c8e');
+   await import('./walk.js?v=0f8323cbe2948c56');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
