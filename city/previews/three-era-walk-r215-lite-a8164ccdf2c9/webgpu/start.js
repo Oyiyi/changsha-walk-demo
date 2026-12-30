@@ -65,15 +65,25 @@ else{
  }
  if(route==='2026-08'){
    const target=new URL(first),south=target.searchParams.get('stationRoute')==='plaza';
+   const lane=south&&target.searchParams.get('stationLane')==='west';
+   target.searchParams.delete('stationLane');
    if(south){
      routes[route]+='&stationRoute=plaza';
+     if(lane)routes[route]+='&stationLane=west';
      target.searchParams.delete('stationRoute');
    }else target.searchParams.set('stationRoute','plaza');
    const branch=document.createElement('a');
    branch.href=target.href;
    branch.textContent=south?'走进广厅':'走南连廊';
    branch.title=south?'切换到钟楼和芙蓉纹广厅路线':'切换到西广场、南连廊和展示窗路线';
-   menu.querySelector('b').textContent=south?'长沙站 · 南廊':'长沙站 · 广厅';
+   const side=document.createElement('a'),dest=new URL(first);
+   dest.searchParams.set('stationRoute','plaza');
+   if(lane)dest.searchParams.delete('stationLane');
+   else dest.searchParams.set('stationLane','west');
+   side.href=dest.href;
+   side.textContent=lane?'走南连廊':'走西侧内巷';
+   menu.insertBefore(side,reset);
+   menu.querySelector('b').textContent=lane?'长沙站 · 内巷推演':south?'长沙站 · 南廊':'长沙站 · 广厅';
    menu.insertBefore(branch,reset);
    menu.style.flexWrap='wrap';
    menu.style.maxWidth='calc(100vw - 42px)';
@@ -95,7 +105,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=94f0181db0c39fd4');
+   await import('./walk.js?v=9937d8cbda6e19ee');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
