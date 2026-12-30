@@ -28,6 +28,20 @@ else{
  menu.querySelector('a').href=home.href+'#'+new URLSearchParams(routes[route]).get('era');
  const [reset,share]=menu.querySelectorAll('button');
  if(route==='2026-15'&&new URL(first).searchParams.get('sky')==='dusk')routes[route]+='&sky=dusk';
+ if(route==='1975-02'){
+   const dest=new URL(first),grove=dest.searchParams.get('bridgePath')==='grove';
+   if(grove){
+     const q=new URLSearchParams(routes[route]);
+     q.set('focus','orange-isle-1975-grove-walk');
+     q.delete('bridgeMainSpanWalk');
+     routes[route]='?'+q;
+     dest.searchParams.delete('bridgePath');
+     menu.querySelector('b').textContent='1975 南支桥至公廨';
+   }else dest.searchParams.set('bridgePath','grove');
+   const link=document.createElement('a');
+   link.href=dest.href;link.textContent=grove?'走西汊主跨':'走南支桥至公廨';
+   menu.insertBefore(link,reset);
+ }
  if(route==='2026-04'){
    const paths=[
      ['','书院主线','yuelu-modern-gate-through-walk'],
@@ -131,7 +145,7 @@ else{
  history.replaceState(null,'',routes[route]);
  try{
    if(!navigator.gpu)throw Error('请使用支持 WebGPU 的浏览器，并开启硬件加速。');
-   await import('./walk.js?v=51734fe0254814bb');
+   await import('./walk.js?v=b9ebc2e027798805');
    await window.demoReady;document.querySelector('#world').focus();
  }catch(e){document.querySelector('#load-message').textContent=e.message;console.error(e)}
  finally{history.replaceState(null,'',first)}
